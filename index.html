@@ -21,7 +21,7 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="./event.css">
+<link rel="stylesheet" href="./event.css?v=20261217c">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@1,400&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
 :root{--bg:#F6F7F5;--ink:#1E2A33;--sub:#4F6B80;--line:#D9DEDC;--card:#fff;--green:#2F5A2A;--snow:#E9ECEA}
@@ -154,22 +154,26 @@ footer{background:#EEF1F2}
 <nav class="nav sans" aria-label="주 메뉴"><div class="in"><a href="#event">행사 안내</a><a href="#voices">추모글</a><a href="#/board">전체 글</a><a href="#bio">故 박재흥 (1973–2026)</a><a href="#/robots">휴머노이드</a><a href="#leave">글 남기기</a></div></nav>
 <section id="event" class="event" aria-labelledby="event-heading">
   <div class="wrap">
-    <h2 id="event-heading">행사 안내</h2>
-    <p class="event-name">故 박재흥 교수 기념 서울대학교 휴머노이드 심포지엄</p>
-    <dl class="event-facts sans">
-      <dt>일시</dt><dd><time datetime="2026-12-29">2026년 12월 29일(화)</time></dd>
-      <dt>1부</dt><dd><span class="event-time">10:00–17:00</span>서울대학교 휴머노이드 심포지엄</dd>
-      <dt>2부</dt><dd><span class="event-time">17:00–18:00</span>故 박재흥 교수 추모식</dd>
-      <dt>3부</dt><dd><span class="event-time">18:30–</span>추모만찬</dd>
-      <dt>장소</dt><dd>서울대학교 해동첨단공학관(303동)</dd>
-      <dt>중계</dt><dd>심포지엄은 <a href="https://www.youtube.com/@SNURoboticsInstitute" target="_blank" rel="noopener">서울대학교 로보틱스연구소 YouTube 채널</a>에서 생중계됩니다</dd>
-      <dt>주최</dt><dd><a href="https://robotics.snu.ac.kr/">서울대학교 로보틱스연구소</a></dd>
+    <p class="eyebrow sans">SYMPOSIUM</p>
+    <h2 id="event-heading">故 박재흥 교수 기념<br class="ev-br"> 서울대학교 휴머노이드 심포지엄</h2>
+    <dl class="ev-key sans">
+      <div><dt>일시</dt><dd><time datetime="2026-12-29">2026년 12월 29일 (화)</time></dd></div>
+      <div><dt>장소</dt><dd>서울대학교 해동첨단공학관 (303동)</dd></div>
+      <div><dt>생중계</dt><dd><a href="https://www.youtube.com/@SNURoboticsInstitute" target="_blank" rel="noopener">로보틱스연구소 YouTube ↗</a></dd></div>
     </dl>
+    <ol class="ev-prog">
+      <li><span class="sans">1부 · 10:00–17:00</span><strong>서울대학교 휴머노이드 심포지엄</strong></li>
+      <li><span class="sans">2부 · 17:00–18:00</span><strong>故 박재흥 교수 추모식</strong></li>
+      <li><span class="sans">3부 · 18:30–</span><strong>추모만찬</strong></li>
+    </ol>
+    <h3 class="ev-sub">발표자</h3>
+    <ul id="event-speakers" class="ev-speakers sans"></ul>
     <div class="event-actions sans">
       <a class="event-rsvp" href="https://forms.gle/VqiGbqPsUgpi2W6w8">참석 신청</a>
-      <a class="event-schedule-link" href="./speakers.html">발표자 보기</a>
       <a class="event-schedule-link" href="./schedule.html">시간표 보기</a>
+      <a class="event-schedule-link" href="./speakers.html">발표자 소속·연구실 보기</a>
     </div>
+    <p class="ev-host sans">주최 <a href="https://robotics.snu.ac.kr/">서울대학교 로보틱스연구소</a></p>
   </div>
 </section>
 <section class="feat" id="voices"><div class="wrap">
@@ -266,5 +270,6 @@ footer .ri-home:hover{color:var(--ink);border-bottom-color:var(--sub)}
 <main id="view-post" class="view"><div class="topbar sans"><div class="in"><a href="#/board">← 전체 추모글</a><a href="#/">처음으로</a></div></div>
 <article class="post"><div class="wrap" id="post"></div></article></main><script src="./tributes.js?v=20261217d"></script>
 <script src="./site.js?v=20261217b"></script>
+<script src="./speakers.js?v=20261217c"></script>
 </body>
 </html>

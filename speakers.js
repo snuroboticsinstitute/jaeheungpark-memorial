@@ -18,14 +18,35 @@
     { name: "임대규", title: "최고AI책임자(CAIO)", org: "로브로스", photo: "./assets/speakers/lim-daegyu.jpg" },
   ];
 
-  const list = document.getElementById("speaker-list");
-
   function element(tag, className, text) {
     const node = document.createElement(tag);
     if (className) node.className = className;
     if (text) node.textContent = text;
     return node;
   }
+
+  // 메인 페이지 행사 안내: 사진·이름·소속만 간단히
+  const compact = document.getElementById("event-speakers");
+  if (compact) {
+    for (const person of speakers) {
+      const card = element("li", "ev-sp");
+      const photo = element("div", "ev-sp-photo", person.photo ? "" : "사진 준비 중");
+      if (person.photo) {
+        const image = document.createElement("img");
+        image.src = person.photo;
+        image.alt = `${person.name} 사진`;
+        image.loading = "lazy";
+        photo.append(image);
+      }
+      const name = element("p", "ev-sp-name", person.name);
+      if (person.title) name.append(element("span", "", person.title));
+      card.append(photo, name, element("p", "ev-sp-org", person.org));
+      compact.append(card);
+    }
+  }
+
+  const list = document.getElementById("speaker-list");
+  if (!list) return;
 
   for (const person of speakers) {
     const card = element("li", "speaker-card");
