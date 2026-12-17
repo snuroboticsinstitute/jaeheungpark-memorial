@@ -6,14 +6,14 @@
       time: "10:00–17:00",
       location: venue,
       items: [
-        { time: "10:00–10:10", title: "개회 · 인사" },
-        { time: "10:10–10:20", title: "기조강연 (서울대학교 로보틱스연구소 조규진 소장)" },
-        { time: "10:20–10:40", title: "박용래 교수" },
-        { time: "10:40–11:00", title: "이이수 박사" },
-        { time: "11:00–11:20", title: "이준기 교수" },
+        { time: "10:00–10:30", title: "기조강연: 조규진 교수", org: "서울대학교 로보틱스연구소장" },
+        { time: "10:30–10:50", title: "박용래 교수", org: "서울대학교 기계공학부" },
+        { time: "10:50–11:10", title: "이이수 박사", org: "한국과학기술연구원(KIST) 휴머노이드연구단" },
+        { time: "11:10–11:30", title: "이준기 교수", org: "서울대학교 AI연구원" },
         {
-          time: "11:20–11:40",
+          time: "11:30–11:50",
           title: "김상현 교수",
+          org: "경희대학교 기계공학과",
           talks: [
             {
               name: "김상현",
@@ -25,17 +25,17 @@
             },
           ],
         },
-        { time: "11:40–13:30", title: "오찬", pause: true },
-        { time: "13:30–13:50", title: "박종우 교수" },
-        { time: "13:50–14:10", title: "주한별 교수" },
-        { time: "14:10–14:30", title: "박수한 교수" },
-        { time: "14:30–14:50", title: "이동준 교수" },
-        { time: "14:50–15:10", title: "김준형 박사" },
-        { time: "15:10–15:30", title: "신동준 교수" },
-        { time: "15:30–15:50", title: "허성문 대표" },
-        { time: "15:50–16:10", title: "최종현 교수" },
-        { time: "16:10–16:30", title: "임대규 박사" },
-        { time: "16:30–16:50", title: "도재영 교수" },
+        { time: "11:50–13:30", title: "오찬", pause: true },
+        { time: "13:30–13:50", title: "박종우 교수", org: "서울대학교 기계공학부" },
+        { time: "13:50–14:10", title: "주한별 교수", org: "서울대학교 컴퓨터공학부" },
+        { time: "14:10–14:30", title: "박수한 교수", org: "광운대학교 로봇학부" },
+        { time: "14:30–14:50", title: "이동준 교수", org: "서울대학교 기계공학부" },
+        { time: "14:50–15:10", title: "김준형 박사", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터" },
+        { time: "15:10–15:30", title: "신동준 교수", org: "연세대학교 기계공학과" },
+        { time: "15:30–15:50", title: "허성문 대표", org: "블루로빈" },
+        { time: "15:50–16:10", title: "최종현 교수", org: "서울대학교 전기·정보공학부" },
+        { time: "16:10–16:30", title: "임대규 박사", org: "로브로스" },
+        { time: "16:30–16:50", title: "도재영 교수", org: "서울대학교 전기·정보공학부" },
         { time: "16:50–17:00", title: "1부 마무리" },
       ],
     },
@@ -100,10 +100,9 @@
     for (const item of items) {
       const entry = document.createElement("li");
       const row = element(item.talks ? "summary" : "div", item.pause ? "program-row program-pause" : "program-row", "");
-      row.append(
-        element("span", "program-time", item.time),
-        element("span", "program-item", item.title),
-      );
+      const label = element("span", "program-item", item.title);
+      if (item.org) label.append(element("span", "program-org", item.org));
+      row.append(element("span", "program-time", item.time), label);
       if (item.note) row.append(element("span", "program-note", item.note));
       if (item.talks) {
         const disclosure = element("details", "talk-disclosure", "");
