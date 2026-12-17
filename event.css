@@ -59,6 +59,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   padding: 0;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(7, auto);
+  grid-auto-flow: column;
   column-gap: 2.4rem;
   border-top: 1px solid rgba(47, 90, 42, 0.28);
 }
@@ -80,7 +82,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   .ev-key { grid-template-columns: minmax(0, 1fr); gap: 0.7rem; }
   .ev-prog { grid-template-columns: minmax(0, 1fr); }
   .ev-prog li + li { border-left: 0; border-top: 1px solid rgba(47, 90, 42, 0.28); }
-  .ev-speakers { grid-template-columns: minmax(0, 1fr); }
+  .ev-speakers { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-flow: row; }
   .ev-sp { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
 
