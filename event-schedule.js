@@ -97,7 +97,7 @@
     const header = element("header", "program-header", "");
     header.append(
       element("h2", "program-title", title),
-      element("p", "program-meta sans", `${time} · ${location}`),
+      element("p", "program-meta sans", time),
     );
     const list = element("ul", "program-list sans", "");
     for (const item of items) {
