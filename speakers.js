@@ -7,6 +7,8 @@
     { name: "이동준", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소", lab: "인터랙티브/네트워크 로보틱스 연구실 (INRoL)", photo: "./assets/speakers/lee-dongjun.jpg" },
     { name: "주한별", title: "부교수", org: "서울대학교 컴퓨터공학부 · 로보틱스연구소", lab: "비주얼 컴퓨팅 연구실 (Visual Computing Lab)", photo: "./assets/speakers/joo-hanbyul.jpg" },
     { name: "이준기", title: "연구교수", org: "서울대학교 AI연구원", lab: "바이오지능연구실 (Biointelligence Lab)", photo: "./assets/speakers/lee-junki.jpg" },
+    { name: "도재영", title: "조교수", org: "서울대학교 전기·정보공학부 · 로보틱스연구소", lab: "AIDAS 연구실 (AIDAS Lab)", photo: "./assets/speakers/do-jaeyoung.jpg" },
+    { name: "최종현", title: "부교수", org: "서울대학교 전기·정보공학부 · 로보틱스연구소", lab: "머신 퍼셉션 및 추론 연구실 (Machine Perception & Reasoning Lab)", photo: "./assets/speakers/choi-jonghyun.jpg" },
     { name: "신동준", title: "교수", org: "연세대학교 기계공학과", lab: "인간중심AI로보틱스 연구실 (Human-Centered AI Robotics Lab)", photo: "./assets/speakers/shin-dongjun.jpg" },
     { name: "이이수", title: "책임연구원", org: "한국과학기술연구원(KIST) 휴머노이드연구단", photo: "./assets/speakers/lee-yisoo.jpg" },
     { name: "김상현", title: "조교수", org: "경희대학교 기계공학과", lab: "RCI Lab (Robot Control and Intelligence Lab)", photo: "./assets/speakers/kim-sanghyun.jpg" },
@@ -14,8 +16,6 @@
     { name: "김준형", title: "", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터", photo: "" },
     { name: "허성문", title: "대표", org: "블루로빈", photo: "./assets/speakers/hur-sungmoon.jpg" },
     { name: "임대규", title: "최고AI책임자(CAIO)", org: "로브로스", photo: "./assets/speakers/lim-daegyu.jpg" },
-    { name: "도재영", title: "조교수", org: "서울대학교 전기·정보공학부", lab: "AIDAS 연구실 (AIDAS Lab)", photo: "./assets/speakers/do-jaeyoung.jpg" },
-    { name: "최종현", title: "부교수", org: "서울대학교 전기·정보공학부", lab: "머신 퍼셉션 및 추론 연구실 (Machine Perception & Reasoning Lab)", photo: "./assets/speakers/choi-jonghyun.jpg" },
   ];
 
   const list = document.getElementById("speaker-list");
