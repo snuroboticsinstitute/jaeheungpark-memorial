@@ -25,23 +25,15 @@
     return node;
   }
 
-  // 메인 페이지 행사 안내: 사진·이름·소속만 간단히
+  // 메인 페이지 행사 안내: 사진 없이 이름·소속만 글로
   const compact = document.getElementById("event-speakers");
   if (compact) {
     for (const person of speakers) {
-      const card = element("li", "ev-sp");
-      const photo = element("div", "ev-sp-photo", person.photo ? "" : "사진 준비 중");
-      if (person.photo) {
-        const image = document.createElement("img");
-        image.src = person.photo;
-        image.alt = `${person.name} 사진`;
-        image.loading = "lazy";
-        photo.append(image);
-      }
-      const name = element("p", "ev-sp-name", person.name);
-      if (person.title) name.append(element("span", "", person.title));
-      card.append(photo, name, element("p", "ev-sp-org", person.org));
-      compact.append(card);
+      const row = element("li", "ev-sp");
+      const name = element("span", "ev-sp-name", person.name);
+      if (person.title) name.append(element("span", "ev-sp-title", person.title));
+      row.append(name, element("span", "ev-sp-org", person.org));
+      compact.append(row);
     }
   }
 
