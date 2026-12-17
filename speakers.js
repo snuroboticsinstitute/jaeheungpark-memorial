@@ -4,8 +4,8 @@
   const speakers = [
     { name: "조규진", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소장", lab: "비아이로보틱스 실험실 (Bioinspired Embodied Intelligence Robotics Lab)", photo: "./assets/speakers/cho-kyujin.jpg" },
     { name: "박용래", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소", lab: "소프트 로봇 및 바이오닉스 연구실 (Soft Robotics and Bionics Lab)", photo: "./assets/speakers/park-yonglae.jpg" },
-    { name: "이동준", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소", lab: "인터랙티브/네트워크 로보틱스 연구실 (INRoL)", photo: "./assets/speakers/lee-dongjun.jpg" },
     { name: "주한별", title: "부교수", org: "서울대학교 컴퓨터공학부 · 로보틱스연구소", lab: "비주얼 컴퓨팅 연구실 (Visual Computing Lab)", photo: "./assets/speakers/joo-hanbyul.jpg" },
+    { name: "이동준", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소", lab: "인터랙티브/네트워크 로보틱스 연구실 (INRoL)", photo: "./assets/speakers/lee-dongjun.jpg" },
     { name: "최종현", title: "부교수", org: "서울대학교 전기·정보공학부 · 로보틱스연구소", lab: "머신 퍼셉션 및 추론 연구실 (Machine Perception & Reasoning Lab)", photo: "./assets/speakers/choi-jonghyun.jpg" },
     { name: "도재영", title: "조교수", org: "서울대학교 전기·정보공학부 · 로보틱스연구소", lab: "AIDAS 연구실 (AIDAS Lab)", photo: "./assets/speakers/do-jaeyoung.jpg" },
     { name: "이준기", title: "연구교수", org: "서울대학교 AI연구원", lab: "바이오지능연구실 (Biointelligence Lab)", photo: "./assets/speakers/lee-junki.jpg" },
