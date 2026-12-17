@@ -14,6 +14,8 @@
     { name: "김준형", title: "", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터", photo: "" },
     { name: "허성문", title: "대표", org: "블루로빈", photo: "./assets/speakers/hur-sungmoon.jpg" },
     { name: "임대규", title: "최고AI책임자(CAIO)", org: "로브로스", photo: "./assets/speakers/lim-daegyu.jpg" },
+    { name: "도재영", title: "조교수", org: "서울대학교 전기·정보공학부", lab: "AIDAS 연구실 (AIDAS Lab)", photo: "./assets/speakers/do-jaeyoung.jpg" },
+    { name: "최종현", title: "부교수", org: "서울대학교 전기·정보공학부", lab: "머신 퍼셉션 및 추론 연구실 (Machine Perception & Reasoning Lab)", photo: "./assets/speakers/choi-jonghyun.jpg" },
   ];
 
   const list = document.getElementById("speaker-list");
