@@ -38,7 +38,7 @@
         { time: "15:45–16:00", title: "최종현 교수", org: "서울대학교 전기·정보공학부" },
         { time: "16:00–16:15", title: "임대규 박사", org: "로브로스" },
         { time: "16:15–16:30", title: "도재영 교수", org: "서울대학교 전기·정보공학부" },
-        { time: "16:30–16:45", title: "추가 발표자" },
+        { time: "16:30–16:45", title: "추가 발표자", muted: true },
         { time: "16:45–17:00", title: "1부 마무리" },
       ],
     },
@@ -102,7 +102,7 @@
     const list = element("ul", "program-list sans", "");
     for (const item of items) {
       const entry = document.createElement("li");
-      const row = element(item.talks ? "summary" : "div", item.pause ? "program-row program-pause" : "program-row", "");
+      const row = element(item.talks ? "summary" : "div", item.pause ? "program-row program-pause" : item.muted ? "program-row program-muted" : "program-row", "");
       const label = element("span", "program-item", item.title);
       if (item.org) label.append(element("span", "program-org", item.org));
       row.append(element("span", "program-time", item.time), label);

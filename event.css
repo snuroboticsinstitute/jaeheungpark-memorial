@@ -149,6 +149,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .program-time { color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .program-item { font-weight: 500; }
 .program-pause .program-item { font-weight: 400; color: var(--sub); }
+.program-muted .program-item { font-size: 0.84em; font-weight: 400; color: #8A9AA6; }
 .program-org { margin-left: 0.6em; font-size: 0.84em; font-weight: 400; color: var(--sub); }
 .talk-disclosure > summary .program-org { color: var(--sub); font-weight: 400; }
 .program-note { grid-column: 2; color: var(--sub); font-size: 0.8rem; }
