@@ -119,8 +119,8 @@ const tributes = [
     "group": "제자들",
     "name": "김동현",
     "role": "1X Technologies 박사 · 박재흥 교수의 제자",
-    "cardimg": "./assets/kimdh-drc.jpg",
-    "cardalt": "DARPA 로보틱스 챌린지 현장의 Team SNU 연구진",
+    "cardimg": "./assets/kimdh-ramen.jpg",
+    "cardalt": "라면 광고 촬영 현장에서 Team SNU 로봇과 함께한 연구진",
     "source": "제어·로봇·시스템학회지 특별기고문 3장(박수한·허성문 정리)에 인용된 김동현 박사의 회고",
     "keyen": "",
     "key": "우리 연구실은 교수님이 만든 작은 사회라고 생각합니다. 그 작은 사회가 좋은 사람들로 이루어져 있는 게 우연이라고 생각하지 않습니다.",
@@ -206,6 +206,8 @@ const tributes = [
     "role": "지능정보융합학과 교수",
     "source": "서울대학교 융합과학기술대학원 블로그 「고(故) 박재흥 교수님을 추모합니다」 (2026.7.20)",
     "keyen": "",
+    "cardimg": "./assets/kimdh-drc.jpg",
+    "cardalt": "DARPA 로보틱스 챌린지 현장의 Team SNU 연구진",
     "key": "마지막까지 지도 학생들의 진로를 걱정하시며 한 명의 제자라도 인생의 다음 chapter로 늦지 않게 나아가게 하시려던 교수님의 열정과 자상함에 깊이 감동받았습니다.",
     "lang": "ko",
     "body": [
@@ -461,6 +463,8 @@ const tributes = [
     "role": "박사과정 제자 · 첫 연구의 기억, 그리고 운명처럼 다시 돌아온 로봇의 길에서",
     "source": "서울대학교 융합과학기술대학원 블로그 「고(故) 박재흥 교수님을 추모합니다」 (2026.7.20)",
     "keyen": "",
+    "cardimg": "./assets/limym-legs.jpg",
+    "cardalt": "빨간 휴머노이드 다리를 점검하는 연구원들",
     "key": "로봇과 동역학을 본질적으로 이해하고 제어할 수 있는, 박재흥 교수님처럼 진짜 로봇을 아는 분의 연구와 열정이 지금 학계에 얼마나 소중한지 잘 알고 있습니다.",
     "lang": "ko",
     "body": [
