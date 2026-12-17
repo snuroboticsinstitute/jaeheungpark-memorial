@@ -2,7 +2,7 @@
   const venue = "서울대학교 해동첨단공학관(303동)";
   const program = [
     {
-      title: "1부 · 故 박재흥 교수 기념 서울대학교 휴머노이드 심포지엄",
+      title: "1부 · 그가 남긴 과제: 휴머노이드의 본질",
       time: "10:00–17:00",
       location: venue,
       items: [

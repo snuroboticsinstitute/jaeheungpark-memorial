@@ -122,7 +122,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .schedule-nav a:hover { text-decoration: underline; }
 .schedule-content { padding-block: clamp(1.8rem, 5vw, 3.5rem) 4rem; }
 .schedule-heading { margin-bottom: 1.5rem; }
-.schedule-heading h1 { margin: 0 0 0.4rem; font-size: clamp(1.7rem, 5vw, 2.45rem); line-height: 1.4; }
+.schedule-heading h1 { margin: 0 0 0.4rem; font-size: clamp(1.4rem, 4vw, 1.95rem); font-weight: 600; line-height: 1.45; }
+.schedule-heading h1 .nw { display: inline-block; }
 .schedule-heading p { margin: 0 0 0.25rem; font-size: clamp(0.9rem, 2.5vw, 1rem); line-height: 1.65; }
 .schedule-heading .schedule-date { color: var(--sub); font-size: 0.88rem; }
 .program-part {
