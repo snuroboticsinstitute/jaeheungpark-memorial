@@ -20,6 +20,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 }
 .event-facts dt { font-weight: 700; color: var(--green); }
 .event-facts dd { margin: 0; }
+.event-time { display: inline-block; min-width: 7.2em; color: var(--sub); font-variant-numeric: tabular-nums; }
 
 .event-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .event-rsvp, .event-schedule-link {
