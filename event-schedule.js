@@ -3,7 +3,7 @@
   const program = [
     {
       title: "1부 · 서울대학교 휴머노이드 심포지엄",
-      time: "10:30–16:40",
+      time: "10:00–17:00",
       location: venue,
       items: [
         { time: "10:00–10:30", title: "등록 및 입장" },
@@ -34,7 +34,7 @@
     },
     {
       title: "2부 · 故 박재흥 교수 추모식",
-      time: "17:00–17:40",
+      time: "17:00–18:00",
       location: venue,
       items: [
         { time: "17:00–17:05", title: "개식, 묵념 및 약력 소개" },
