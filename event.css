@@ -86,6 +86,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 }
 
 .event-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.event-actions.ev-top { margin: -1.2rem 0 2.6rem; }
 .event-rsvp, .event-schedule-link {
   border: 1px solid var(--green);
   padding: 0.52rem 1.15rem;
@@ -120,6 +121,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .schedule-nav .schedule-wrap { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.8rem; }
 .schedule-nav a { color: var(--sub); text-decoration: none; font-size: 0.88rem; }
 .schedule-nav a:hover { text-decoration: underline; }
+.schedule-nav-right { display: flex; gap: 1.2rem; }
 .schedule-content { padding-block: clamp(1.8rem, 5vw, 3.5rem) 4rem; }
 .schedule-heading { margin-bottom: 1.5rem; }
 .schedule-heading h1 { margin: 0 0 0.4rem; font-size: clamp(1.4rem, 4vw, 1.95rem); font-weight: 600; line-height: 1.45; }
