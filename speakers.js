@@ -2,7 +2,7 @@
   // 발표자 명단 (표시 순서 = 이 목록 순서)
   // name: 이름, title: 직함, org: 소속, lab: 연구실(교수만), url: 연구실 또는 회사·기관 홈페이지 (lab이 있으면 연구실 이름에, 없으면 소속에 링크), photo: 사진 경로 (없으면 비워 두기)
   // brief: 메인 페이지 목록에 보일 소속 (없으면 org를 그대로 씀)
-  // 메인 페이지에서는 앞 8명이 왼쪽 열, 나머지가 오른쪽 열
+  // 메인 페이지에서는 두 명씩 한 줄 (왼쪽 → 오른쪽 순서로 읽힘)
   const speakers = [
     { name: "조규진", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소장", lab: "비아이로보틱스 실험실 (Bioinspired Embodied Intelligence Robotics Lab)", url: "https://www.biorobotics.snu.ac.kr/", photo: "./assets/speakers/cho-kyujin.jpg" },
     { name: "박종우", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소 부소장", lab: "로보틱스 연구실 (Robotics Laboratory)", url: "https://sites.google.com/robotics.snu.ac.kr/fcp/", photo: "./assets/speakers/park-frankchongwoo.jpg" },
