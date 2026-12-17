@@ -6,7 +6,6 @@ const tributes = [
     "role": "스탠퍼드대학교 로보틱스연구소 교수",
     "source": "스탠퍼드 로보틱스연구소 추모사",
     "letter": "./assets/khatib-letter.jpg",
-    "link": "https://robotics.stanford.edu/",
     "keyen": "Jaeheung’s work helped shape modern robotics, but it was his character that strengthened our community.",
     "key": "박재흥의 연구는 현대 로보틱스를 만드는 데 기여했습니다. 그러나 우리 공동체를 더 단단하게 한 것은 그의 인품이었습니다.",
     "leaden": "The robotics community has lost one of its finest scientists, mentors, and friends.",
