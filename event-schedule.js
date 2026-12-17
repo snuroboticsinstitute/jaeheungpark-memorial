@@ -2,7 +2,7 @@
   const venue = "서울대학교 해동첨단공학관(303동)";
   const program = [
     {
-      title: "1부 · 서울대학교 휴머노이드 심포지엄",
+      title: "1부 · 故 박재흥 교수 기념 서울대학교 휴머노이드 심포지엄",
       time: "10:00–17:00",
       location: venue,
       items: [
@@ -36,27 +36,7 @@
       title: "2부 · 故 박재흥 교수 추모식",
       time: "17:00–18:00",
       location: venue,
-      items: [
-        { time: "17:00–17:05", title: "개식, 묵념 및 약력 소개" },
-        { time: "17:05–17:09", title: "추모 영상 상영" },
-        { time: "17:09–17:29", title: "추도사, 추모 말씀 및 제자 회고" },
-        { time: "17:29–17:35", title: "유가족 인사 및 폐식" },
-        { time: "17:35–17:40", title: "기념 촬영" },
-      ],
-      transition: "17:40–18:30 · 기념품 수령 및 3부 장소로 이동(303동 → 310동)",
-    },
-    {
-      title: "3부 · 추모만찬",
-      time: "18:30부터",
-      location: "서울대학교 310동 e-라운지",
-      items: [
-        { time: "18:30–18:40", title: "입장 및 건배" },
-        { time: "18:40–19:20", title: "저녁 식사" },
-        { time: "19:20–19:35", title: "재학생 근황 발표" },
-        { time: "19:35–19:55", title: "졸업생 근황 발표" },
-        { time: "19:55–20:00", title: "경품 추첨" },
-        { time: "20:00 이후", title: "DYROS 단체 사진 및 마무리" },
-      ],
+      items: [],
     },
   ];
 
@@ -129,7 +109,8 @@
       }
       list.append(entry);
     }
-    part.append(header, list);
+    part.append(header);
+    if (items.length) part.append(list);
     if (transition) part.append(element("p", "program-transition sans", transition));
     panel.append(part);
   }
