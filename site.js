@@ -3,7 +3,7 @@ const P=tributes;
 function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function byline(p){return '<b>'+esc(p.name)+'</b> · '+esc(p.role)}
 var fl=document.getElementById('feat-list');
-fl.innerHTML=['khatib','ieee','sh-park','kimdh'].map(function(id){return P.filter(function(p){return p.id===id})[0]}).filter(Boolean).map(function(p){
+fl.innerHTML=['khatib','ieee','sh-park','kimdh','gs-ahnjh','gs-limym'].map(function(id){return P.filter(function(p){return p.id===id})[0]}).filter(Boolean).map(function(p){
  var img=p.cardimg?'<img alt="'+esc(p.cardalt||'')+'" src="'+p.cardimg+'">':'';
  return '<a class="card" href="#/post/'+p.id+'">'+img+'<div class="cb">'+(p.keyen?'<p class="qe">“'+(p.leaden?esc(p.leaden)+' ':'')+esc(p.keyen)+'”</p>':'')+(p.leaden?'<p class="q" style="margin-bottom:10px">'+esc(p.leadko)+'</p>':'')+'<p class="q">'+esc(p.key)+'</p><p class="by">'+byline(p)+'</p><span class="more">전문 읽기 →'+(p.pdf?' · PDF 원문 첨부':'')+'</span></div></a>';
 }).join('');
