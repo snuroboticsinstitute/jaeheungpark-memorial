@@ -133,15 +133,4 @@
     if (transition) part.append(element("p", "program-transition sans", transition));
     panel.append(part);
   }
-
-  // schedule.html#speakers: 발표 목록을 모두 펼치고 첫 발표로 이동
-  const talkSections = [...panel.querySelectorAll(".talk-disclosure")];
-  if (talkSections.length) talkSections[0].id = "speakers";
-  function showSpeakers() {
-    if (location.hash !== "#speakers" || !talkSections.length) return;
-    talkSections.forEach((section) => { section.open = true; });
-    talkSections[0].scrollIntoView();
-  }
-  showSpeakers();
-  window.addEventListener("hashchange", showSpeakers);
 })();

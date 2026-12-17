@@ -1,0 +1,46 @@
+(() => {
+  // 발표자 명단 (표시 순서 = 이 목록 순서)
+  // name: 이름, title: 직함, org: 소속, lab: 연구실(교수만), photo: 사진 경로 (없으면 비워 두기)
+  const speakers = [
+    { name: "조규진", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소장", lab: "비아이로보틱스 실험실 (Bioinspired Embodied Intelligence Robotics Lab)", photo: "./assets/speakers/cho-kyujin.jpg" },
+    { name: "박용래", title: "교수", org: "서울대학교 기계공학부", lab: "소프트 로봇 및 바이오닉스 연구실 (Soft Robotics and Bionics Lab)", photo: "./assets/speakers/park-yonglae.jpg" },
+    { name: "이동준", title: "교수", org: "서울대학교 기계공학부", lab: "인터랙티브/네트워크 로보틱스 연구실 (INRoL)", photo: "./assets/speakers/lee-dongjun.jpg" },
+    { name: "주한별", title: "부교수", org: "서울대학교 컴퓨터공학부", lab: "비주얼 컴퓨팅 연구실 (Visual Computing Lab)", photo: "./assets/speakers/joo-hanbyul.jpg" },
+    { name: "이준기", title: "연구교수", org: "서울대학교 AI연구원", lab: "바이오지능연구실 (Biointelligence Lab)", photo: "./assets/speakers/lee-junki.jpg" },
+    { name: "신동준", title: "교수", org: "연세대학교 기계공학과", lab: "인간중심AI로보틱스 연구실 (Human-Centered AI Robotics Lab)", photo: "./assets/speakers/shin-dongjun.jpg" },
+    { name: "이이수", title: "책임연구원", org: "한국과학기술연구원(KIST) 휴머노이드연구단", photo: "./assets/speakers/lee-yisoo.jpg" },
+    { name: "김상현", title: "조교수", org: "경희대학교 기계공학과", lab: "RCI Lab (Robot Control and Intelligence Lab)", photo: "./assets/speakers/kim-sanghyun.jpg" },
+    { name: "박수한", title: "조교수", org: "광운대학교 로봇학부", lab: "동적로봇 및 자율조작 연구실 (DREAM Lab)", photo: "./assets/speakers/park-suhan.jpg" },
+    { name: "김준형", title: "", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터", photo: "" },
+    { name: "허성문", title: "대표", org: "블루로빈", photo: "./assets/speakers/hur-sungmoon.jpg" },
+    { name: "임대규", title: "최고AI책임자(CAIO)", org: "로브로스", photo: "./assets/speakers/lim-daegyu.jpg" },
+  ];
+
+  const list = document.getElementById("speaker-list");
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  for (const person of speakers) {
+    const card = element("li", "speaker-card");
+    const photo = element("div", "talk-photo", person.photo ? "" : "사진 추가 예정");
+    if (person.photo) {
+      const image = document.createElement("img");
+      image.src = person.photo;
+      image.alt = `${person.name} 사진`;
+      image.loading = "lazy";
+      photo.append(image);
+    }
+    const text = element("div", "speaker-text");
+    const name = element("h2", "speaker-name", person.name);
+    if (person.title) name.append(element("span", "speaker-title", person.title));
+    text.append(name, element("p", "speaker-org", person.org));
+    if (person.lab) text.append(element("p", "speaker-lab", person.lab));
+    card.append(photo, text);
+    list.append(card);
+  }
+})();
