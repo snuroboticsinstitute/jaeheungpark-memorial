@@ -3,9 +3,9 @@
   // name: 이름, title: 직함, org: 소속, lab: 연구실(교수만), photo: 사진 경로 (없으면 비워 두기)
   const speakers = [
     { name: "조규진", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소장", lab: "비아이로보틱스 실험실 (Bioinspired Embodied Intelligence Robotics Lab)", photo: "./assets/speakers/cho-kyujin.jpg" },
-    { name: "박용래", title: "교수", org: "서울대학교 기계공학부", lab: "소프트 로봇 및 바이오닉스 연구실 (Soft Robotics and Bionics Lab)", photo: "./assets/speakers/park-yonglae.jpg" },
-    { name: "이동준", title: "교수", org: "서울대학교 기계공학부", lab: "인터랙티브/네트워크 로보틱스 연구실 (INRoL)", photo: "./assets/speakers/lee-dongjun.jpg" },
-    { name: "주한별", title: "부교수", org: "서울대학교 컴퓨터공학부", lab: "비주얼 컴퓨팅 연구실 (Visual Computing Lab)", photo: "./assets/speakers/joo-hanbyul.jpg" },
+    { name: "박용래", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소", lab: "소프트 로봇 및 바이오닉스 연구실 (Soft Robotics and Bionics Lab)", photo: "./assets/speakers/park-yonglae.jpg" },
+    { name: "이동준", title: "교수", org: "서울대학교 기계공학부 · 로보틱스연구소", lab: "인터랙티브/네트워크 로보틱스 연구실 (INRoL)", photo: "./assets/speakers/lee-dongjun.jpg" },
+    { name: "주한별", title: "부교수", org: "서울대학교 컴퓨터공학부 · 로보틱스연구소", lab: "비주얼 컴퓨팅 연구실 (Visual Computing Lab)", photo: "./assets/speakers/joo-hanbyul.jpg" },
     { name: "이준기", title: "연구교수", org: "서울대학교 AI연구원", lab: "바이오지능연구실 (Biointelligence Lab)", photo: "./assets/speakers/lee-junki.jpg" },
     { name: "신동준", title: "교수", org: "연세대학교 기계공학과", lab: "인간중심AI로보틱스 연구실 (Human-Centered AI Robotics Lab)", photo: "./assets/speakers/shin-dongjun.jpg" },
     { name: "이이수", title: "책임연구원", org: "한국과학기술연구원(KIST) 휴머노이드연구단", photo: "./assets/speakers/lee-yisoo.jpg" },
