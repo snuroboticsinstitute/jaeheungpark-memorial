@@ -15,7 +15,7 @@
     { name: "이준기", title: "연구교수", org: "서울대학교 AI연구원", lab: "바이오지능연구실 (Biointelligence Lab)", url: "https://bi.snu.ac.kr/", photo: "./assets/speakers/lee-junki.jpg" },
     { name: "신동준", title: "교수", org: "연세대학교 기계공학과", brief: "연세대학교 기계공학과 · 인간중심AI로보틱스 연구실", lab: "인간중심AI로보틱스 연구실 (Human-Centered AI Robotics Lab)", url: "https://hcr.yonsei.ac.kr/", photo: "./assets/speakers/shin-dongjun.jpg" },
     { name: "이이수", title: "책임연구원", org: "한국과학기술연구원(KIST) 휴머노이드연구단", url: "https://www.kist.re.kr/", photo: "./assets/speakers/lee-yisoo.jpg" },
-    { name: "김상현", title: "조교수", org: "경희대학교 기계공학과", brief: "경희대학교 기계공학과 · RCI Lab", lab: "RCI Lab (Robot Control and Intelligence Lab)", url: "https://rcilab.khu.ac.kr/", photo: "./assets/speakers/kim-sanghyun.jpg" },
+    { name: "김상현", title: "조교수", org: "경희대학교 기계공학과", brief: "경희대학교 기계공학과 · 로봇 제어 및 지능 연구실", lab: "로봇 제어 및 지능 연구실 (RCI Lab)", url: "https://rcilab.khu.ac.kr/", photo: "./assets/speakers/kim-sanghyun.jpg" },
     { name: "박수한", title: "조교수", org: "광운대학교 로봇학부", brief: "광운대학교 로봇학부 · 동적로봇 및 자율조작 연구실", lab: "동적로봇 및 자율조작 연구실 (DREAM Lab)", url: "https://drl.kw.ac.kr/", photo: "./assets/speakers/park-suhan.jpg" },
     { name: "김준형", title: "", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터", url: "https://www.kimm.re.kr/", photo: "" },
     { name: "허성문", title: "대표", org: "블루로빈", url: "https://www.bluerobin.co.kr/", photo: "./assets/speakers/hur-sungmoon.jpg" },
