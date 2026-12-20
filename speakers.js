@@ -30,8 +30,31 @@
   }
 
   // 메인 페이지 행사 안내: 사진 없이 이름·소속만 글로
+  // event-schedule.js가 먼저 실리면 시간표 순서대로 시간과 함께 보여줌
   const compact = document.getElementById("event-speakers");
-  if (compact) {
+  const program = window.EVENT_PROGRAM;
+  if (compact && program) {
+    compact.classList.add("ev-timeline");
+    for (const part of program) {
+      for (const item of part.items || []) {
+        const row = element("li", item.pause ? "ev-sp ev-sp-pause" : "ev-sp");
+        row.append(element("span", "ev-sp-time", item.time));
+        if (item.pause) {
+          row.append(element("span", "ev-sp-name", item.title));
+          compact.append(row);
+          continue;
+        }
+        const [who, rank] = item.title.split(" ");
+        const person = speakers.find((p) => p.name === who) || {};
+        const name = element("span", "ev-sp-name", who);
+        const title = person.title || rank;
+        if (title) name.append(element("span", "ev-sp-title", title));
+        if ((item.org || "").includes("기조강연")) name.append(element("span", "ev-sp-tag", "기조강연"));
+        row.append(name, element("span", "ev-sp-org", person.brief || person.org || item.org));
+        compact.append(row);
+      }
+    }
+  } else if (compact) {
     for (const person of speakers) {
       const row = element("li", "ev-sp");
       const name = element("span", "ev-sp-name", person.name);

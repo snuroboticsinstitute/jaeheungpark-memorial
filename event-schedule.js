@@ -50,7 +50,11 @@
     },
   ];
 
+  // 메인 페이지(speakers.js)도 이 일정을 그대로 가져다 씀
+  window.EVENT_PROGRAM = program;
+
   const panel = document.getElementById("event-program");
+  if (!panel) return;
 
   function element(tag, className, text) {
     const node = document.createElement(tag);

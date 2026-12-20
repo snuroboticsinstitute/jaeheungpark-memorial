@@ -75,6 +75,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .ev-sp-name { font-size: 0.95rem; font-weight: 700; white-space: nowrap; }
 .ev-sp-title { margin-left: 0.35em; font-size: 0.78rem; font-weight: 500; color: var(--sub); }
 .ev-sp-org { font-size: 0.82rem; color: var(--sub); }
+.ev-timeline { grid-template-columns: minmax(0, 1fr); }
+.ev-timeline .ev-sp { grid-template-columns: 6.4rem 12rem minmax(0, 1fr); }
+.ev-sp-time { font-size: 0.82rem; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ev-sp-tag { margin-left: 0.5em; font-size: 0.74rem; font-weight: 600; color: var(--green); }
+.ev-sp-pause .ev-sp-name { grid-column: 2 / -1; font-size: 0.85rem; font-weight: 400; color: var(--sub); }
 .ev-host { margin: 1.1rem 0 0; font-size: 0.8rem; color: var(--sub); }
 .ev-host a { color: inherit; }
 @media (max-width: 680px) {
@@ -83,6 +88,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   .ev-prog li + li { border-left: 0; border-top: 1px solid rgba(47, 90, 42, 0.28); }
   .ev-speakers { grid-template-columns: minmax(0, 1fr); }
   .ev-sp { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .ev-timeline .ev-sp { grid-template-columns: 5.4rem minmax(0, 1fr); column-gap: 0.6rem; }
+  .ev-timeline .ev-sp-org { grid-column: 2; }
+  .ev-timeline .ev-sp-name { white-space: normal; }
 }
 
 .event-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
