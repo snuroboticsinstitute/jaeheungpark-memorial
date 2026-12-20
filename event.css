@@ -163,6 +163,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .program-pause .program-item { font-weight: 400; color: var(--sub); }
 .program-muted .program-item { font-size: 0.84em; font-weight: 400; color: #8A9AA6; }
 .program-org { margin-left: 0.6em; font-size: 0.84em; font-weight: 400; color: var(--sub); }
+.program-link { color: inherit; text-decoration: underline; text-decoration-color: rgba(47, 90, 42, 0.35); text-underline-offset: 0.18em; }
+.program-link:hover { color: var(--green); text-decoration-color: currentColor; }
 .talk-disclosure > summary .program-org { color: var(--sub); font-weight: 400; }
 .program-note { grid-column: 2; color: var(--sub); font-size: 0.8rem; }
 
