@@ -2,7 +2,7 @@
   const venue = "서울대학교 해동첨단공학관(303동) 2층";
   const program = [
     {
-      title: "1부 · 그가 남긴 과제: 휴머노이드의 본질을 묻는다",
+      title: "1부 · 그가 남긴 과제: 휴머노이드의 본질",
       time: "10:00–17:00",
       location: venue,
       items: [
