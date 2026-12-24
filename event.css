@@ -80,8 +80,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .ev-sp-time { font-size: 0.82rem; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ev-sp-tag { margin-left: 0.5em; font-size: 0.74rem; font-weight: 600; color: var(--green); }
 .ev-sp-pause .ev-sp-name { grid-column: 2 / -1; font-size: 0.85rem; font-weight: 400; color: var(--sub); }
-.ev-sp-topic { grid-column: 2 / -1; font-size: 0.9rem; font-weight: 400; line-height: 1.5; color: var(--ink); overflow-wrap: anywhere; }
-.ev-timeline .ev-sp { row-gap: 0.1rem; }
+.ev-sp-topic { grid-column: 2 / -1; font-size: 0.88rem; font-weight: 400; line-height: 1.55; color: var(--sub); overflow-wrap: anywhere; }
+.ev-timeline .ev-sp { row-gap: 0.3rem; padding-block: 0.8rem; }
 .ev-host { margin: 1.1rem 0 0; font-size: 0.8rem; color: var(--sub); }
 .ev-host a { color: inherit; }
 @media (max-width: 680px) {
@@ -155,7 +155,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   grid-template-columns: 7rem minmax(0, 1fr);
   align-items: baseline;
   gap: 0.45rem;
-  padding-block: 0.47rem;
+  padding-block: 0.75rem;
   font-size: 0.91rem;
   line-height: 1.55;
 }
@@ -165,8 +165,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .program-pause .program-item { font-weight: 400; color: var(--sub); }
 .program-muted .program-item { font-size: 0.84em; font-weight: 400; color: #8A9AA6; }
 .program-org { margin-left: 0.6em; font-size: 0.84em; font-weight: 400; color: var(--sub); }
-.program-topic { display: block; margin-top: 0.1rem; font-size: 0.95em; font-weight: 400; line-height: 1.5; color: var(--ink); overflow-wrap: anywhere; }
-.talk-disclosure > summary .program-topic { color: var(--ink); font-weight: 400; }
+.program-topic { display: block; margin-top: 0.3rem; font-size: 0.95em; font-weight: 400; line-height: 1.55; color: var(--sub); overflow-wrap: anywhere; }
+.talk-disclosure > summary .program-topic { color: var(--sub); font-weight: 400; }
 .program-link { color: inherit; text-decoration: underline; text-decoration-color: rgba(47, 90, 42, 0.35); text-underline-offset: 0.18em; }
 .program-link:hover { color: var(--green); text-decoration-color: currentColor; }
 .talk-disclosure > summary .program-org { color: var(--sub); font-weight: 400; }

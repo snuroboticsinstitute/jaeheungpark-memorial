@@ -13,7 +13,7 @@
         { time: "11:00–11:15", title: "휴식", pause: true },
         { time: "11:15–11:30", title: "이준기 교수", topic: "로봇 파운데이션 모델(RFM)과 데이터 플라이휠의 선순환(Robot Foundation Model and Data Flywheel)", org: "서울대학교 AI연구원 · 바이오지능연구실", link: "바이오지능연구실", url: "https://bi.snu.ac.kr/" },
         { time: "11:30–11:45", title: "이이수 박사", topic: "자체개발 휴머노이드의 보행 제어 강화학습: 마주친 문제들과 연구들", org: "한국과학기술연구원(KIST) 휴머노이드연구단", link: "한국과학기술연구원(KIST) 휴머노이드연구단", url: "https://sites.google.com/view/kist-arc/home/people/pi-profile" },
-        { time: "11:45–12:00", title: "허성문 대표", org: "블루로빈 · 서울대 DYROS 스핀오프", link: "블루로빈", url: "https://www.bluerobin.co.kr/" },
+        { time: "11:45–12:00", title: "허성문 대표", topic: "사람에게 도움이 되는 로봇을 향해: 블루로빈의 시작과 도전", org: "블루로빈 · 서울대 DYROS 스핀오프", link: "블루로빈", url: "https://www.bluerobin.co.kr/" },
         { time: "12:00–12:15", title: "주한별 교수", topic: "사람의 움직임에서 휴머노이드의 움직임으로", org: "서울대학교 컴퓨터공학부 · 비주얼 컴퓨팅 연구실", link: "비주얼 컴퓨팅 연구실", url: "https://jhugestar.github.io/" },
         { time: "12:15–13:45", title: "오찬 · 로보틱스연구소 투어", pause: true },
         { time: "13:45–14:00", title: "이동준 교수", org: "서울대학교 기계공학부 · 인터랙티브/네트워크 로보틱스 연구실", link: "인터랙티브/네트워크 로보틱스 연구실", url: "https://www.inrol.snu.ac.kr/" },
