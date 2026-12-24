@@ -16,7 +16,7 @@
         { time: "11:45–12:00", title: "허성문", topic: "사람에게 도움이 되는 로봇을 향해: 블루로빈의 시작과 도전", org: "블루로빈 대표 · 서울대 DYROS 스핀오프", link: "블루로빈", url: "https://www.bluerobin.co.kr/" },
         { time: "12:00–12:15", title: "주한별", topic: "사람의 움직임에서 휴머노이드의 움직임으로", org: "서울대학교 컴퓨터공학부 교수 · 비주얼 컴퓨팅 연구실", link: "비주얼 컴퓨팅 연구실", url: "https://jhugestar.github.io/" },
         { time: "12:15–13:45", title: "오찬", pause: true },
-        { time: "13:45–14:00", title: "이동준", org: "서울대학교 기계공학부 교수 · 인터랙티브/네트워크 로보틱스 연구실", link: "인터랙티브/네트워크 로보틱스 연구실", url: "https://www.inrol.snu.ac.kr/" },
+        { time: "13:45–14:00", title: "이동준", topic: "휴머노이드 개발을 위한 시뮬레이션의 기술적 도전", org: "서울대학교 기계공학부 교수 · 인터랙티브/네트워크 로보틱스 연구실", link: "인터랙티브/네트워크 로보틱스 연구실", url: "https://www.inrol.snu.ac.kr/" },
         {
           time: "14:00–14:15",
           title: "김상현", topic: "전신 제어에서 Physical AI까지: 구속조건을 지키는 휴머노이드 조작 제어",
