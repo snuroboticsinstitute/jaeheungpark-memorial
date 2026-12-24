@@ -109,7 +109,13 @@
     for (const item of items) {
       const entry = document.createElement("li");
       const row = element(item.talks ? "summary" : "div", item.pause ? "program-row program-pause" : item.muted ? "program-row program-muted" : "program-row", "");
-      const label = element("span", "program-item", item.title);
+      const label = element("span", "program-item", item.pause ? item.title : "");
+      if (!item.pause) {
+        // 이름은 크게, 직위(교수·박사·대표)는 소속처럼 작게
+        const [who, ...rank] = item.title.split(" ");
+        label.append(element("span", "program-name", who));
+        if (rank.length) label.append(" ", element("span", "program-rank", rank.join(" ")));
+      }
       if (item.org) {
         const org = element("span", "program-org", "");
         const at = item.link && item.url ? item.org.indexOf(item.link) : -1;
