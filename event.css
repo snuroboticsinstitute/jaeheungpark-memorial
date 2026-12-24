@@ -81,6 +81,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
 .ev-sp-pause .ev-sp-name { grid-column: 2 / -1; font-size: 0.85rem; font-weight: 400; color: var(--sub); }
 .ev-sp-topic { grid-column: 2 / -1; font-size: 0.88rem; font-weight: 400; line-height: 1.55; color: var(--sub); overflow-wrap: anywhere; }
 .ev-timeline .ev-sp { row-gap: 0.3rem; padding-block: 0.8rem; }
+.ev-timeline .ev-sp-pause { padding-block: 0.3rem; line-height: 1.5; }
 .ev-host { margin: 1.1rem 0 0; font-size: 0.8rem; color: var(--sub); }
 .ev-host a { color: inherit; }
 @media (max-width: 680px) {
