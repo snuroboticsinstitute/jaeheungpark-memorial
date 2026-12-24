@@ -51,6 +51,7 @@
         if (title) name.append(element("span", "ev-sp-title", title));
         if ((item.org || "").includes("기조강연")) name.append(element("span", "ev-sp-tag", "기조강연"));
         row.append(name, element("span", "ev-sp-org", person.brief || person.org || item.org));
+        if (item.topic) row.append(element("span", "ev-sp-topic", item.topic));
         compact.append(row);
       }
     }
