@@ -20,7 +20,7 @@
         {
           time: "14:00–14:15",
           title: "김상현 교수", topic: "전신 제어에서 Physical AI까지: 구속조건을 지키는 휴머노이드 조작 제어",
-          org: "경희대학교 기계공학과 · 로봇 제어 및 지능 연구실", link: "로봇 제어 및 지능 연구실", url: "https://rcilab.khu.ac.kr/",
+          org: "경희대학교 기계공학부 · 로봇 제어 및 지능 연구실", link: "로봇 제어 및 지능 연구실", url: "https://rcilab.khu.ac.kr/",
           talks: [
             {
               name: "김상현",
@@ -40,7 +40,7 @@
         { time: "15:30–15:45", title: "휴식", pause: true },
         { time: "15:45–16:00", title: "도재영 교수", org: "서울대학교 전기·정보공학부 · 인공지능 및 빅데이터 시스템 연구실", link: "인공지능 및 빅데이터 시스템 연구실", url: "https://aidas.snu.ac.kr/" },
         { time: "16:00–16:15", title: "임대규 박사", topic: "Lab2Real Gap: 휴머노이드 기업이 풀어야 할 문제들", org: "로브로스 · 최고AI책임자", link: "로브로스", url: "https://www.robros.co.kr/" },
-        { time: "16:15–16:30", title: "신동준 교수", topic: "Beyond “Advanced Robotics”", org: "연세대학교 기계공학과 · 인간중심AI로보틱스 연구실", link: "인간중심AI로보틱스 연구실", url: "https://hcr.yonsei.ac.kr/" },
+        { time: "16:15–16:30", title: "신동준 교수", topic: "Beyond “Advanced Robotics”", org: "연세대학교 기계공학부 · 인간중심AI로보틱스 연구실", link: "인간중심AI로보틱스 연구실", url: "https://hcr.yonsei.ac.kr/" },
         { time: "16:30–17:00", title: "심포지엄 마무리 및 폐회", pause: true },
       ],
     },
