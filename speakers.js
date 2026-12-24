@@ -15,7 +15,7 @@
     { name: "조규진", org: "서울대학교 기계공학부 교수 · 로보틱스연구소장", lab: "비아이로보틱스 실험실 (Bioinspired Embodied Intelligence Robotics Lab)", url: "https://www.biorobotics.snu.ac.kr/", photo: "./assets/speakers/cho-kyujin.jpg" },
     { name: "최종현", org: "서울대학교 전기·정보공학부 교수 · 로보틱스연구소", lab: "기계 인지 및 추론 연구실 (Machine Perception & Reasoning Lab)", url: "https://snumprlab.github.io/", photo: "./assets/speakers/choi-jonghyun.jpg" },
     { name: "박수한", org: "광운대학교 로봇학부 교수", lab: "동적로봇 및 자율조작 연구실 (DREAM Lab)", url: "https://drl.kw.ac.kr/", photo: "./assets/speakers/park-suhan.jpg" },
-    { name: "김준형", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터 박사", url: "https://www.kimm.re.kr/sub010204", photo: "" },
+    { name: "김준형", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터 박사", url: "https://www.kimm.re.kr/sub010204", photo: "./assets/speakers/kim-junhyung.jpg" },
     { name: "도재영", org: "서울대학교 전기·정보공학부 교수 · 로보틱스연구소", lab: "인공지능 및 빅데이터 시스템 연구실 (AIDAS Lab)", url: "https://aidas.snu.ac.kr/", photo: "./assets/speakers/do-jaeyoung.jpg" },
     { name: "임대규", org: "로브로스 최고AI책임자", url: "https://www.robros.co.kr/", photo: "./assets/speakers/lim-daegyu.jpg" },
     { name: "신동준", org: "연세대학교 기계공학부 교수", lab: "인간중심AI로보틱스 연구실 (Human-Centered AI Robotics Lab)", url: "https://hcr.yonsei.ac.kr/", photo: "./assets/speakers/shin-dongjun.jpg" },
