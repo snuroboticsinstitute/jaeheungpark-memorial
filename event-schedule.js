@@ -38,7 +38,7 @@
         { time: "15:00–15:15", title: "박수한", topic: "우리가 그리고 휴머노이드가 꿈꾸는 자율조작", org: "광운대학교 로봇학부 교수 · 동적로봇 및 자율조작 연구실", link: "동적로봇 및 자율조작 연구실", url: "https://drl.kw.ac.kr/" },
         { time: "15:15–15:30", title: "김준형", topic: "한국기계연구원(KIMM)의 휴머노이드 로봇 개발 현황", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터 박사", link: "한국기계연구원 AI로봇연구소 첨단로봇연구센터", url: "https://www.kimm.re.kr/sub010204" },
         { time: "15:30–15:45", title: "휴식", pause: true },
-        { time: "15:45–16:00", title: "도재영", org: "서울대학교 전기·정보공학부 교수 · 인공지능 및 빅데이터 시스템 연구실", link: "인공지능 및 빅데이터 시스템 연구실", url: "https://aidas.snu.ac.kr/" },
+        { time: "15:45–16:00", title: "도재영", topic: "Combining physical work with intelligent agents", org: "서울대학교 전기·정보공학부 교수 · 인공지능 및 빅데이터 시스템 연구실", link: "인공지능 및 빅데이터 시스템 연구실", url: "https://aidas.snu.ac.kr/" },
         { time: "16:00–16:15", title: "임대규", topic: "Lab2Real Gap: 휴머노이드 기업이 풀어야 할 문제들", org: "로브로스 최고AI책임자", link: "로브로스", url: "https://www.robros.co.kr/" },
         { time: "16:15–16:30", title: "신동준", topic: "Beyond “Advanced Robotics”", org: "연세대학교 기계공학부 교수 · 인간중심AI로보틱스 연구실", link: "인간중심AI로보틱스 연구실", url: "https://hcr.yonsei.ac.kr/" },
         { time: "16:30–17:00", title: "심포지엄 마무리 및 폐회", pause: true },
