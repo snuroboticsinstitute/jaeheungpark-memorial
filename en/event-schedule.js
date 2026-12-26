@@ -1,5 +1,5 @@
 (() => {
-  const venue = "2F, Haedong Advanced Engineering Building (Bldg. 303), Seoul National University";
+  const venue = "Haedong Advanced Engineering Building 2nd Floor, Seoul National University";
   const program = [
     {
       title: "Part 1 · The Challenges He Left Us",
