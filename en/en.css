@@ -19,3 +19,5 @@ main#view-main .hero .in .box h1 br { display: inline !important; }
 }
 .program-org { display: block; margin-left: 0; }
 .schedule-nav .schedule-wrap { flex-wrap: wrap; }
+.ev-sub-time { margin-left: 0.5em; font-size: 0.88rem; font-weight: 400; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ev-sub-end { padding-bottom: 1rem; margin-bottom: 2.2rem; border-bottom: 1px solid var(--line); }
