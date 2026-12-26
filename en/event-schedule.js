@@ -2,7 +2,7 @@
   const venue = "2nd Floor, Haedong Advanced Engineering Building, Seoul National University";
   const program = [
     {
-      title: "Part 1 - Symposium\nThe Challenges He Left Us: What Makes a Humanoid?",
+      title: "Part 1 - Symposium\nThe Challenges He Left Us: The Road to the True Humanoid",
       time: "10:00–17:00",
       location: venue,
       items: [
