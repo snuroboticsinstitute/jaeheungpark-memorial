@@ -6,7 +6,7 @@
       time: "10:00–17:00",
       location: venue,
       items: [
-        { time: "10:00–10:05", title: "Opening & Welcome Remarks", pause: true },
+        { time: "10:00–10:05", title: "Welcome Remarks", pause: true },
         { time: "10:05–10:30", title: "Frank C. Park", topic: "From Whole-Body Control to Avatars and Humanoids: The Legacy of Jaeheung Park", org: "Professor, Dept. of Mechanical Engineering, SNU · Robotics Laboratory · Keynote", link: "Robotics Laboratory", url: "https://sites.google.com/robotics.snu.ac.kr/fcp/" },
         { time: "10:30–10:45", title: "Nojun Kwak", topic: "Robot Agent Frameworks for Physical AI", org: "Professor, Dept. of Intelligence and Information, SNU · MIPA Lab", link: "MIPA Lab", url: "https://mipal.snu.ac.kr/" },
         { time: "10:45–11:00", title: "Yong-Lae Park", topic: "Soft Artificial Skin and Muscles for Future Humanoids", org: "Professor, Dept. of Mechanical Engineering, SNU · Soft Robotics and Bionics Lab", link: "Soft Robotics and Bionics Lab", url: "https://softrobotics.snu.ac.kr/" },
