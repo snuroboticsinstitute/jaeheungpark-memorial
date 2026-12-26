@@ -45,7 +45,7 @@
       ],
     },
     {
-      title: "Part 2 - Memorial Service\nA Tribute to Professor Jaeheung Park",
+      title: "Part 2 - Memorial Service\nBeyond the Humanoid Winter",
       time: "17:00–18:00",
       location: venue,
       items: [],
