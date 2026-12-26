@@ -115,7 +115,7 @@
     return Object.assign({}, t, {
       keyen: "", leaden: "", leadko: "", lang: "en",
       cardimg: path(t.cardimg), letter: path(t.letter), pdf: path(t.pdf), videoposter: path(t.videoposter),
-      note: e.original ? "" : partial ? "This tribute was written in Korean. Only the excerpt above has been translated by the SNU Robotics Institute." : "Translated from the Korean by the SNU Robotics Institute.",
+      note: e.original ? "" : partial ? "This tribute was written in Korean. Only the excerpt above has been translated." : "Translated from the Korean.",
       ko: !e.original, partial,
     }, e, { body: e.original ? t.body.map((b) => b[0]) : e.body || [] });
   });
