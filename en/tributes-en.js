@@ -41,7 +41,7 @@
     "sh-heo": { group: WORKED, name: "Sungmoon Hur", role: "CEO, Blue Robin", source: ICROS,
       key: "A robotics competition is where real problems in society become concrete research goals, and where we find out whether technology developed in the lab actually helps people in the real world." },
     "gs-ahnjh": { group: FACULTY, name: "Jung Ho Ahn", role: DII, source: BLOG,
-      key: "I was deeply moved by his passion and kindness: to the very end, he worried about his students’ futures, hoping to help even one more of them move on to the next stage of their lives in time.",
+      key: "To the very end, he worried about his students’ futures, hoping to help even one more of them move on to the next stage of their lives in time. I was deeply moved by his passion and kindness.",
       cardalt: "Team SNU at the DARPA Robotics Challenge",
       body: [
         "Our colleague passed away today. (I am writing this on a flight to the United States for a business trip, so by now it has become yesterday.)",
