@@ -1,0 +1,18 @@
+/* 영문판에서만 쓰는 조정. 나머지 모양은 국문판(event.css)과 같음 */
+body, .schedule-page { word-break: normal; overflow-wrap: break-word; line-height: 1.75; }
+.rt p { word-break: normal !important; }
+.inv { max-width: 600px !important; }
+.ev-key { grid-template-columns: auto minmax(0, 23rem) auto; }
+@media (min-width: 681px) {
+  .ev-timeline .ev-sp { grid-template-columns: 6.4rem 7.6rem minmax(0, 1fr); }
+}
+@media (max-width: 680px) {
+  .ev-key { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  main#view-main .hero .in .box { padding: 16px 20px !important; }
+  main#view-main .hero .in .box h1 { font-size: clamp(22px, 6.6vw, 34px) !important; }
+  .schedule-heading h1 .nw { display: inline; }
+}
+.program-org { display: block; margin-left: 0; }
+.schedule-nav .schedule-wrap { flex-wrap: wrap; }
