@@ -3,7 +3,7 @@ const tributes = [
     "id": "khatib",
     "group": "세계의 동료들",
     "name": "오사마 카팁 (Oussama Khatib)",
-    "role": "스탠퍼드대학교 로보틱스연구소 교수",
+    "role": "스탠퍼드대학교 로보틱스연구소 소장",
     "source": "스탠퍼드 로보틱스연구소 추모사",
     "letter": "./assets/khatib-letter.jpg",
     "keyen": "Jaeheung’s work helped shape modern robotics, but it was his character that strengthened our community.",
