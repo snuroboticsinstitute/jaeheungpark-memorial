@@ -21,5 +21,5 @@ main#view-main .hero .in .box h1 br { display: inline !important; }
 .ev-sub-time { margin-left: 0.5em; font-size: 0.88rem; font-weight: 400; color: var(--sub); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ev-prog .ev-time { display: inline; margin-left: 0.8em; font-weight: 400; }
 .ev-sub-topic { display: block; margin-top: 0.15rem; font-size: 1rem; font-weight: 400; }
-.program-title { white-space: pre-line; }
+.program-theme { display: block; margin-top: 0.1rem; font-size: clamp(1rem, 2.2vw, 1.08rem); font-weight: 400; }
 .ev-sub-end { padding-bottom: 1rem; margin-bottom: 2.2rem; border-bottom: 1px solid var(--line); }

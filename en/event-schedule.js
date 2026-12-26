@@ -2,7 +2,8 @@
   const venue = "Haedong Advanced Engineering Building 2nd Floor, Seoul National University";
   const program = [
     {
-      title: "Part 1 - Symposium\nThe Challenges He Left Us: The Road to the True Humanoid",
+      title: "Part 1 - Symposium",
+      topic: "The Challenges He Left Us: The Road to the True Humanoid",
       time: "10:00–17:00",
       location: venue,
       items: [
@@ -45,7 +46,8 @@
       ],
     },
     {
-      title: "Part 2 - Memorial Service\nBeyond the Humanoid Winter",
+      title: "Part 2 - Memorial Service",
+      topic: "Beyond the Humanoid Winter",
       time: "17:00–18:00",
       location: venue,
       items: [],
@@ -96,11 +98,13 @@
     return card;
   }
 
-  for (const { title, time, location, items, transition } of program) {
+  for (const { title, topic, time, location, items, transition } of program) {
     const part = element("section", "program-part", "");
     const header = element("header", "program-header", "");
+    const heading = element("h2", "program-title", title);
+    if (topic) heading.append(element("span", "program-theme", topic));
     header.append(
-      element("h2", "program-title", title),
+      heading,
       element("p", "program-meta sans", time),
     );
     const list = element("ul", "program-list sans", "");
