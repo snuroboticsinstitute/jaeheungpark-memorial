@@ -36,7 +36,7 @@
         { time: "14:30–14:45", title: "휴식", pause: true },
         { time: "14:45–15:00", title: "최종현", topic: "Adapting actions to changing environments by vision and language", org: "서울대학교 전기·정보공학부 교수 · 기계 인지 및 추론 연구실", link: "기계 인지 및 추론 연구실", url: "https://snumprlab.github.io/" },
         { time: "15:00–15:15", title: "박수한", topic: "우리가 그리고 휴머노이드가 꿈꾸는 자율조작", org: "광운대학교 로봇학부 교수 · 동적로봇 및 자율조작 연구실", link: "동적로봇 및 자율조작 연구실", url: "https://drl.kw.ac.kr/" },
-        { time: "15:15–15:30", title: "김준형", topic: "한국기계연구원(KIMM)의 휴머노이드 로봇 개발 현황", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터 박사", link: "한국기계연구원 AI로봇연구소 첨단로봇연구센터", url: "https://www.kimm.re.kr/sub010204" },
+        { time: "15:15–15:30", title: "김준형", topic: "휴머노이드의 운동 능력 확장: 안정적 보행에서 동적 전신 운동까지", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터 박사", link: "한국기계연구원 AI로봇연구소 첨단로봇연구센터", url: "https://www.kimm.re.kr/sub010204" },
         { time: "15:30–15:45", title: "휴식", pause: true },
         { time: "15:45–16:00", title: "도재영", topic: "Combining physical work with intelligent agents", org: "서울대학교 전기·정보공학부 교수 · 인공지능 및 빅데이터 시스템 연구실", link: "인공지능 및 빅데이터 시스템 연구실", url: "https://aidas.snu.ac.kr/" },
         { time: "16:00–16:15", title: "임대규", topic: "Lab2Real Gap: 휴머노이드 기업이 풀어야 할 문제들", org: "로브로스 최고AI책임자", link: "로브로스", url: "https://www.robros.co.kr/" },
