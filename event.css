@@ -261,3 +261,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline
   .program-header, .program-list, .program-transition { padding-inline: 0.75rem; }
   .program-row { grid-template-columns: 5.75rem minmax(0, 1fr); font-size: 0.81rem; }
 }
+
+/* English 버튼: 눈에 잘 띄게 (12/26) */
+a[hreflang="en"]{display:inline-block;border:1.5px solid #2F5A2A;border-radius:999px;padding:3px 14px;color:#2F5A2A!important;font-family:'Noto Sans KR',sans-serif;font-weight:700;font-size:13px;line-height:1.5;text-decoration:none;background:rgba(255,255,255,.75)}
+a[hreflang="en"]:hover{background:#2F5A2A;color:#fff!important}
+.nav a[hreflang="en"]{padding:1px 12px}
+.hero .lang-en{position:absolute;top:14px;right:16px;z-index:3;font-size:14px;padding:5px 16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+@media(min-width:720px){.hero .lang-en{top:20px;right:28px}}
