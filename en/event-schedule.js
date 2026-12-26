@@ -2,7 +2,7 @@
   const venue = "2nd Floor, Haedong Advanced Engineering Building, Seoul National University";
   const program = [
     {
-      title: "Part 1 - Symposium\nThe Challenges He Left Us",
+      title: "Part 1: Symposium\nThe Challenges He Left Us",
       time: "10:00–17:00",
       location: venue,
       items: [
@@ -12,14 +12,14 @@
         { time: "10:45–11:00", title: "Yong-Lae Park", topic: "Soft Artificial Skin and Muscles for Future Humanoids", org: "Professor, Dept. of Mechanical Engineering, SNU · Soft Robotics and Bionics Lab", link: "Soft Robotics and Bionics Lab", url: "https://softrobotics.snu.ac.kr/" },
         { time: "11:00–11:15", title: "Break", pause: true },
         { time: "11:15–11:30", title: "Jun Ki Lee", topic: "Robot Foundation Model and Data Flywheel", org: "Research Professor, AI Institute, SNU · Biointelligence Lab", link: "Biointelligence Lab", url: "https://bi.snu.ac.kr/" },
-        { time: "11:30–11:45", title: "Yisoo Lee", topic: "Reinforcement Learning for Walking Control of Our In-House Humanoid: Problems Faced and Research", org: "Dr., Center for Humanoid Research, Korea Institute of Science and Technology (KIST)", link: "Center for Humanoid Research, Korea Institute of Science and Technology (KIST)", url: "https://sites.google.com/view/kist-arc/home/people/pi-profile" },
-        { time: "11:45–12:00", title: "Sungmoon Hur", topic: "Toward Robots That Help People: The Beginnings and Challenges of Blue Robin", org: "CEO, Blue Robin · Spin-off of DYROS Lab, SNU", link: "Blue Robin", url: "https://www.bluerobin.co.kr/" },
+        { time: "11:30–11:45", title: "Yisoo Lee", topic: "Reinforcement Learning for Walking Control of Our In-House Humanoid: Problems Faced and Research", org: "Principal Researcher, Center for Humanoid Research, Korea Institute of Science and Technology (KIST)", link: "Center for Humanoid Research, Korea Institute of Science and Technology (KIST)", url: "https://sites.google.com/view/kist-arc/home/people/pi-profile" },
+        { time: "11:45–12:00", title: "Sungmoon Hur", topic: "Toward Robots That Help People: The Beginnings and Challenges of Blue Robin", org: "CEO, Blue Robin (a spin-off of DYROS Lab, SNU)", link: "Blue Robin", url: "https://www.bluerobin.co.kr/" },
         { time: "12:00–12:15", title: "Hanbyul Joo", topic: "From Human Motion to Humanoid Motion", org: "Professor, Dept. of Computer Science and Engineering, SNU · Visual Computing Lab", link: "Visual Computing Lab", url: "https://jhugestar.github.io/" },
         { time: "12:15–13:45", title: "Lunch", pause: true },
         { time: "13:45–14:00", title: "Dongjun Lee", topic: "Technical Challenges of Simulation for Humanoid Development", org: "Professor, Dept. of Mechanical Engineering, SNU · Interactive & Networked Robotics Lab (INRoL)", link: "Interactive & Networked Robotics Lab (INRoL)", url: "https://www.inrol.snu.ac.kr/" },
         {
           time: "14:00–14:15",
-          title: "Sanghyun Kim", topic: "The Questions Whole-Body Control Left Us: Keeping Constraints in the Age of Learning",
+          title: "Sanghyun Kim", topic: "The Question Whole-Body Control Left Us: Keeping Constraints in the Age of Learning",
           org: "Professor, Dept. of Mechanical Engineering, Kyung Hee University · RCI Lab", link: "RCI Lab", url: "https://rcilab.khu.ac.kr/",
           talks: [
             {
@@ -27,7 +27,7 @@
               honorific: "",
               affiliation: "Professor, Dept. of Mechanical Engineering, Kyung Hee University · RCI Lab",
               photo: "../assets/shkim.jpg",
-              title: "The Questions Whole-Body Control Left Us: Keeping Constraints in the Age of Learning",
+              title: "The Question Whole-Body Control Left Us: Keeping Constraints in the Age of Learning",
               abstract: "Whole-body control of humanoids has long dealt with the problem of moving many joints together while respecting constraints such as joint limits, collisions and contact forces at every instant. Today learned policies generate a robot’s motion, but those policies do not guarantee that the constraints will hold. Starting from the whole-body control research the speaker carried out at DYROS under the guidance of the late Professor Jaeheung Park, this talk asks where and how constraints should be kept in the age of learning, and answers with this year’s work at the RCI Lab, Kyung Hee University. It presents, with results on real robots, methods for handling constraints directly within sampling-based predictive control (MPPI), for planning paths suited to the robot’s body and its surroundings, and for correcting learned policies such as Diffusion Policy and VLA with optimal control and force information, without retraining. Finally, viewing optimal control and learning as different solutions to the same problem, it suggests directions that students beginning humanoid research could study together.",
             },
           ],
@@ -36,7 +36,7 @@
         { time: "14:30–14:45", title: "Break", pause: true },
         { time: "14:45–15:00", title: "Jonghyun Choi", topic: "Adapting Actions to Changing Environments by Vision and Language", org: "Professor, Dept. of Electrical and Computer Engineering, SNU · Machine Perception & Reasoning Lab", link: "Machine Perception & Reasoning Lab", url: "https://snumprlab.github.io/" },
         { time: "15:00–15:15", title: "Suhan Park", topic: "Autonomous Manipulation: The Dream We Share with Humanoids", org: "Professor, School of Robotics, Kwangwoon University · DREAM Lab", link: "DREAM Lab", url: "https://drl.kw.ac.kr/" },
-        { time: "15:15–15:30", title: "Junhyung Kim", topic: "Expanding the Motor Capabilities of Humanoids: From Stable Walking to Dynamic Whole-Body Motion", org: "Dr., Korea Institute of Machinery and Materials (KIMM)", link: "Korea Institute of Machinery and Materials (KIMM)", url: "https://www.kimm.re.kr/sub010204" },
+        { time: "15:15–15:30", title: "Junhyung Kim", topic: "Expanding the Motor Capabilities of Humanoids: From Stable Walking to Dynamic Whole-Body Motion", org: "Researcher, Korea Institute of Machinery and Materials (KIMM)", link: "Korea Institute of Machinery and Materials (KIMM)", url: "https://www.kimm.re.kr/sub010204" },
         { time: "15:30–15:45", title: "Break", pause: true },
         { time: "15:45–16:00", title: "Jaeyoung Do", topic: "Combining Physical Work with Intelligent Agents", org: "Professor, Dept. of Electrical and Computer Engineering, SNU · AIDAS Lab", link: "AIDAS Lab", url: "https://aidas.snu.ac.kr/" },
         { time: "16:00–16:15", title: "Daegyu Lim", topic: "The Lab2Real Gap: Problems Humanoid Companies Must Solve", org: "Chief AI Officer, ROBROS", link: "ROBROS", url: "https://www.robros.co.kr/" },
@@ -45,7 +45,7 @@
       ],
     },
     {
-      title: "Part 2 - Memorial\nMemorial for Professor Jaeheung Park",
+      title: "Part 2: Memorial\nMemorial Service for Professor Jaeheung Park",
       time: "17:00–18:00",
       location: venue,
       items: [],
