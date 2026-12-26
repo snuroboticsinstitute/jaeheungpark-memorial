@@ -8,7 +8,7 @@
   const DII = "Professor, Dept. of Intelligence and Information, SNU";
 
   const en = {
-    "khatib": { group: WORLD, name: "Oussama Khatib", role: "Professor, Stanford Robotics Lab, Stanford University", source: "Tribute from the Stanford Robotics Lab", original: true,
+    "khatib": { group: WORLD, name: "Oussama Khatib", role: "Director, Stanford Robotics Lab, Stanford University", source: "Tribute from the Stanford Robotics Lab", original: true,
       key: "Jaeheung’s work helped shape modern robotics, but it was his character that strengthened our community.",
       note: "", cardalt: "Professor Oussama Khatib and Professor Jaeheung Park" },
     "ieee": { group: WORLD, name: "Frank Park · Oussama Khatib · Nancy Amato · Aude Billard · Kyujin Cho", role: "Co-authors, IEEE Robotics and Automation Society tribute", source: "IEEE Robotics & Automation Magazine, September 2026 · “In Memoriam: Jaeheung Park (1973–2026)” (excerpt)", original: true,

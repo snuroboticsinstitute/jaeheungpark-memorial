@@ -2,7 +2,7 @@
   const venue = "2nd Floor, Haedong Advanced Engineering Building, Seoul National University";
   const program = [
     {
-      title: "Part 1 · The Challenges He Left Us",
+      title: "Part 1 - Symposium\nThe Challenges He Left Us",
       time: "10:00–17:00",
       location: venue,
       items: [
@@ -45,7 +45,7 @@
       ],
     },
     {
-      title: "Part 2 · Memorial for Professor Jaeheung Park",
+      title: "Part 2 - Memorial\nMemorial for Professor Jaeheung Park",
       time: "17:00–18:00",
       location: venue,
       items: [],
