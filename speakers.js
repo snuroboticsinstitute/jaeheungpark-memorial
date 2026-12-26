@@ -12,7 +12,7 @@
     { name: "주한별", org: "서울대학교 컴퓨터공학부 교수 · 로보틱스연구소", lab: "비주얼 컴퓨팅 연구실 (Visual Computing Lab)", url: "https://jhugestar.github.io/", photo: "./assets/speakers/joo-hanbyul.jpg" },
     { name: "이동준", org: "서울대학교 기계공학부 교수 · 로보틱스연구소", lab: "인터랙티브/네트워크 로보틱스 연구실 (INRoL)", url: "https://www.inrol.snu.ac.kr/", photo: "./assets/speakers/lee-dongjun.jpg" },
     { name: "김상현", org: "경희대학교 기계공학부 교수", lab: "로봇 제어 및 지능 연구실 (RCI Lab)", url: "https://rcilab.khu.ac.kr/", photo: "./assets/speakers/kim-sanghyun.jpg" },
-    { name: "조규진", org: "서울대학교 기계공학부 교수 · 로보틱스연구소장", lab: "비아이로보틱스 실험실 (Bioinspired Embodied Intelligence Robotics Lab)", url: "https://www.biorobotics.snu.ac.kr/", photo: "./assets/speakers/cho-kyujin.jpg" },
+    { name: "조규진", org: "서울대학교 기계공학부 교수 · 로보틱스연구소장", lab: "바이오로보틱스 연구실 (BioRobotics Laboratory)", url: "https://www.biorobotics.snu.ac.kr/", photo: "./assets/speakers/cho-kyujin.jpg" },
     { name: "최종현", org: "서울대학교 전기·정보공학부 교수 · 로보틱스연구소", lab: "기계 인지 및 추론 연구실 (Machine Perception & Reasoning Lab)", url: "https://snumprlab.github.io/", photo: "./assets/speakers/choi-jonghyun.jpg" },
     { name: "박수한", org: "광운대학교 로봇학부 교수", lab: "동적로봇 및 자율조작 연구실 (DREAM Lab)", url: "https://drl.kw.ac.kr/", photo: "./assets/speakers/park-suhan.jpg" },
     { name: "김준형", org: "한국기계연구원 AI로봇연구소 첨단로봇연구센터 박사", url: "https://www.kimm.re.kr/sub010204", photo: "./assets/speakers/kim-junhyung.jpg" },

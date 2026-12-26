@@ -32,7 +32,7 @@
             },
           ],
         },
-        { time: "14:15–14:30", title: "조규진", topic: "바이오닉 핸드에서 로봇 핸드로", org: "서울대학교 기계공학부 교수 · 비아이로보틱스 실험실 · 로보틱스연구소장", link: "비아이로보틱스 실험실", url: "https://www.biorobotics.snu.ac.kr/" },
+        { time: "14:15–14:30", title: "조규진", topic: "바이오닉 핸드에서 로봇 핸드로", org: "서울대학교 기계공학부 교수 · 바이오로보틱스 연구실 · 로보틱스연구소장", link: "바이오로보틱스 연구실", url: "https://www.biorobotics.snu.ac.kr/" },
         { time: "14:30–14:45", title: "휴식", pause: true },
         { time: "14:45–15:00", title: "최종현", topic: "Adapting actions to changing environments by vision and language", org: "서울대학교 전기·정보공학부 교수 · 기계 인지 및 추론 연구실", link: "기계 인지 및 추론 연구실", url: "https://snumprlab.github.io/" },
         { time: "15:00–15:15", title: "박수한", topic: "우리가 그리고 휴머노이드가 꿈꾸는 자율조작", org: "광운대학교 로봇학부 교수 · 동적로봇 및 자율조작 연구실", link: "동적로봇 및 자율조작 연구실", url: "https://drl.kw.ac.kr/" },
