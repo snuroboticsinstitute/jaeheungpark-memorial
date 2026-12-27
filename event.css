@@ -268,3 +268,7 @@ a[hreflang="en"]:hover{background:#2F5A2A;color:#fff!important}
 .nav a[hreflang="en"]{padding:1px 12px}
 .hero .lang-en{position:absolute;top:14px;right:16px;z-index:3;font-size:14px;padding:5px 16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 @media(min-width:720px){.hero .lang-en{top:20px;right:28px}}
+
+/* 메인 시간표: 발표 제목을 소속보다 잘 보이게 (12/27) */
+.ev-timeline .ev-sp-topic { font-size: 0.98rem; font-weight: 500; line-height: 1.5; color: var(--ink); }
+.ev-timeline .ev-sp-org { font-size: 0.76rem; line-height: 1.5; }
