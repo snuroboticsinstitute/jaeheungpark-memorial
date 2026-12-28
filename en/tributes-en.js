@@ -16,7 +16,7 @@
       note: "The talk excerpts come from the written script and may differ slightly from the talk as given.",
       seps: { 0: "From the memorial talk at Humanoids 2026 · December 8, 2026", 2: "From the LinkedIn tribute · June 26, 2026" },
       figs: { 1: { img: "../assets/sentis-park.jpg?v=2", alt: "Professor Luis Sentis and Professor Jaeheung Park, Humanoids 2023, Austin", cap: "Professor Luis Sentis and Professor Jaeheung Park, Humanoids 2023, Austin" } },
-      linklabel: "Read the original on LinkedIn", cardalt: "Three people smiling with their joined hands raised high",
+      linklabel: "Read the original on LinkedIn", cardimg: "../assets/paper-wbc-en.jpg", cardalt: "Paper: Whole-Body Dynamic Behavior and Control of Human-Like Robots, one of the most cited papers in the International Journal of Humanoid Robotics, by Khatib, Sentis, Park and Warren, 2004",
       postalt: "Three people smiling with their joined hands raised high" },
     "ieee": { group: WORLD, name: "Frank Park · Oussama Khatib · Nancy Amato · Aude Billard · Kyujin Cho", role: "Co-authors, IEEE Robotics and Automation Society tribute", source: "IEEE Robotics & Automation Magazine, September 2026 · “In Memoriam: Jaeheung Park (1973–2026)” (excerpt)", original: true,
       key: "A leading authority on whole-body humanoid control as well as avatar robotics and human–robot interaction, he combined expertise in robotics, control theory, AI, and mechanics to develop advanced robotic platforms.",
