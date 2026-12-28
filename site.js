@@ -24,7 +24,7 @@ function drawPost(id){
  if(p.photo)h+='<img alt="오사마 카팁 교수와 박재흥 교수" src="'+p.cardimg+'"><p class="cap">오사마 카팁 교수와 함께, 서울대 DYROS 연구실에서</p>';
  if(p.video)h+='<a href="https://www.youtube.com/watch?v='+p.video+'" target="_blank" rel="noopener" style="display:block;position:relative;width:100%;aspect-ratio:16/9;margin:0 0 24px;'+(p.videoposter?'background:#000 url('+p.videoposter+') center/cover':'background:linear-gradient(135deg,#1b2a2f,#0e1417)')+';text-decoration:none;color:#fff;border:1px solid #2a3a40"><span style="position:absolute;left:50%;top:46%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(255,255,255,.92)"></span><span style="position:absolute;left:50%;top:46%;margin:-14px 0 0 -9px;border-style:solid;border-width:14px 0 14px 24px;border-color:transparent transparent transparent #111"></span><span style="position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:14px;letter-spacing:.04em">'+esc(p.videolabel||'영상 보기 (YouTube)')+'</span></a>';
  if(p.pending){h+='<div class="pend">'+esc(p.body[0])+'</div>'}
- else if(p.lang==='both'){p.body.forEach(function(b){h+='<p class="en">'+esc(b[0])+'</p><p class="ko">'+esc(b[1])+'</p>'});}
+ else if(p.lang==='both'){p.body.forEach(function(b,k){if(p.seps&&p.seps[k])h+='<p class="nt" style="margin:32px 0 10px">'+esc(p.seps[k])+'</p>';h+='<p class="en">'+esc(b[0])+'</p><p class="ko">'+esc(b[1])+'</p>'});}
  else{p.body.forEach(function(b){h+='<p class="pp">'+esc(b)+'</p>'});}
  if(p.sign)h+='<p class="sg">'+esc(p.sign)+'</p>';
  if(p.note)h+='<p class="nt">'+esc(p.note)+'</p>';
