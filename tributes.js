@@ -40,6 +40,28 @@ const tributes = [
     "cardalt": "오사마 카팁 교수와 박재흥 교수"
   },
   {
+    "id": "sentis",
+    "group": "세계의 동료들",
+    "name": "루이스 센티스 (Luis Sentis)",
+    "role": "텍사스대학교 오스틴 교수 · 스탠퍼드 박사과정 동료 (2000–2005)",
+    "source": "IEEE-RAS Humanoids 2026 추모 발표 (2026년 12월 8일, 산타클라라) · 발표 원고 발췌",
+    "keyen": "We co-created Whole-Body Control for humanoid robots. We built the mathematical framework that still powers humanoids today.",
+    "key": "우리는 휴머노이드 로봇의 전신제어를 함께 만들었습니다. 우리가 세운 수학적 토대는 지금도 휴머노이드를 움직이고 있습니다.",
+    "lang": "both",
+    "body": [
+      [
+        "(…) Jaeheung, Oussama, and I co-created Whole-Body Control for humanoid robots. At a time when humanoids were mostly controlled with rigid position trajectories, we asked a radical question: How do you let a complex, multi-contact human-like robot balance, move, and interact with the world through pure torque, dynamics, and task prioritization? Together we built the mathematical framework—operational space whole-body control, contact-consistent dynamics, and multi-contact compliance—that still powers humanoids across this very conference today.",
+        "(…) 재흥과 오사마, 그리고 저는 휴머노이드 로봇의 전신제어를 함께 만들었습니다. 휴머노이드 대부분이 딱딱한 위치 궤적으로 제어되던 시절, 우리는 급진적인 질문을 던졌습니다. 여러 곳이 접촉하는 복잡한 사람 모양의 로봇이 오직 토크와 동역학, 작업 우선순위만으로 균형을 잡고, 움직이고, 세상과 상호작용하게 하려면 어떻게 해야 할까? 우리가 함께 세운 수학적 토대, 곧 작업공간 전신제어와 접촉 일관 동역학, 다중 접촉 컴플라이언스는 지금도 바로 이 학회에 나온 휴머노이드들을 움직이고 있습니다."
+      ],
+      [
+        "Here is a story I love telling about how we actually built Whole-Body Control. Jaeheung and I had this wonderful, playful competition in the lab—always racing to see who would crack the next piece of the puzzle first! Who would formulate contact-consistent control? Who would nail prioritized multi-contact compliance? Who would get the torque-position transformer working on real robots first? But here is the magic of Jaeheung: our competition never once divided us. Every breakthrough became a shared breakthrough. We pushed each other harder, checked each other's math, and published the foundational papers together—turning friendly lab rivalry into one of the most joyful collaborations of my entire career.",
+        "우리가 실제로 전신제어를 어떻게 만들었는지, 제가 즐겨 하는 이야기가 있습니다. 재흥과 저는 연구실에서 즐겁고 장난스러운 경쟁을 벌이곤 했습니다. 늘 퍼즐의 다음 조각을 누가 먼저 푸는지 겨뤘지요. 접촉 일관 제어는 누가 먼저 정식화할까? 우선순위를 둔 다중 접촉 컴플라이언스는 누가 먼저 해낼까? 토크-위치 변환기를 실제 로봇에서 누가 먼저 돌려 볼까? 하지만 재흥의 놀라운 점은 바로 이것입니다. 우리의 경쟁은 단 한 번도 우리를 갈라놓지 않았습니다. 모든 돌파구는 함께의 돌파구가 되었습니다. 우리는 서로를 더 몰아붙이고, 서로의 수식을 검토하고, 기초가 되는 논문들을 함께 발표했습니다. 연구실의 다정한 경쟁이 제 연구 인생에서 가장 즐거운 협업 가운데 하나가 된 것입니다."
+      ]
+    ],
+    "sign": "— Luis",
+    "note": "발표 원고에서 옮긴 글로, 실제 발표와는 조금 다를 수 있습니다. 한글은 연구소에서 옮긴 번역입니다."
+  },
+  {
     "id": "ieee",
     "group": "세계의 동료들",
     "name": "Frank Park · Oussama Khatib · Nancy Amato · Aude Billard · Kyujin Cho",
