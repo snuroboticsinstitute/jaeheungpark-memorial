@@ -62,16 +62,16 @@ const tributes = [
         "그가 휴머노이드 로봇 분야의 세계적인 리더로 성장하는 모습을 지켜보았습니다. 그에게는 서로를 깊은 사랑으로 아끼는 아름다운 가족이 있었습니다. 그는 건강 때문에 힘든 시간을 보내면서도 미소를 잃지 않았습니다. 재흥, 당신에게서 많은 것을 배웠습니다. 몹시 그리울 겁니다. 당신의 가족과 친구들, 오사마, 그리고 스탠퍼드 연구실 동료들에게 깊은 사랑을 전합니다."
       ]
     ],
-    "figs": {"1": {"img": "./assets/sentis-three.jpg", "alt": "세 사람이 맞잡은 손을 높이 들고 웃는 사진"}},
+    "figs": {"1": {"img": "./assets/sentis-park.jpg?v=2", "alt": "루이스 센티스 교수와 박재흥 교수, Humanoids 2023, 오스틴", "cap": "루이스 센티스 교수와 박재흥 교수, Humanoids 2023, 오스틴"}},
     "seps": {"0": "Humanoids 2026 추모 발표에서 · 2026년 12월 8일", "2": "링크드인 추모글에서 · 2026년 6월 26일"},
     "sign": "— Luis",
     "note": "발표 부분은 원고에서 옮긴 글로, 실제 발표와는 조금 다를 수 있습니다. 한글은 연구소에서 옮긴 번역입니다.",
     "link": "https://www.linkedin.com/posts/luis-sentis_i-lost-my-friend-jaeheung-park-today-we-activity-7476089851801513985-wTpf",
     "linklabel": "링크드인 원문 보기",
-    "cardimg": "./assets/park-tocabi-xprize.jpg",
-    "cardalt": "TOCABI 앞에 선 박재흥 교수 (2022년 ANA Avatar XPRIZE 결선)",
-    "postimg": "./assets/sentis-park.jpg?v=2",
-    "postcap": "루이스 센티스 교수와 박재흥 교수, Humanoids 2023, 오스틴"
+    "cardimg": "./assets/sentis-three.jpg",
+    "cardalt": "세 사람이 맞잡은 손을 높이 들고 웃는 사진",
+    "postimg": "./assets/sentis-three.jpg",
+    "postalt": "세 사람이 맞잡은 손을 높이 들고 웃는 사진"
   },
   {
     "id": "ieee",
