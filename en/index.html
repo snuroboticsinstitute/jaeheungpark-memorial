@@ -103,7 +103,7 @@ a{color:inherit}
 .bio{background:#EEF1F2;border-top:1px solid rgba(47,90,42,.28)}
 .bio .tl{max-width:760px}
 footer{background:#EEF1F2}
-</style><style>.lv,.lv .wrap,.lv p{text-align:left}.lv .btn{margin-left:0}</style><link rel="stylesheet" href="./en.css?v=20261226en25"></head>
+</style><style>.lv,.lv .wrap,.lv p{text-align:left}.lv .btn{margin-left:0}.lv-row{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center}.lv-video{display:block;color:#fff;text-decoration:none;cursor:pointer}.lv-shot{position:relative;display:block;overflow:hidden}.lv-shot img{display:block;width:100%;height:auto}.lv-play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#2F5A2A;box-shadow:0 0 0 5px rgba(255,255,255,.9),0 8px 24px rgba(20,40,20,.35);transition:transform .2s}.lv-play::before{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid #fff;animation:lv-ring 2.4s ease-out infinite}.lv-play::after{content:"";position:absolute;left:30px;top:24px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}.lv-video:hover .lv-play,.lv-video:focus-visible .lv-play{transform:scale(1.08)}.lv-cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 18px;background:#2F5A2A;color:#fff;font-family:"Noto Sans KR",sans-serif;font-size:15px;font-weight:700;line-height:1.5}.lv-cap small{font-size:13px;font-weight:400;opacity:.9}.lv-frame{position:relative;width:100%;aspect-ratio:9/16;background:#000}.lv-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@keyframes lv-ring{0%{transform:scale(1);opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}@media(prefers-reduced-motion:reduce){.lv-play::before{animation:none}}@media(max-width:760px){.lv-row{grid-template-columns:1fr;gap:40px}.lv-row>:last-child{max-width:300px}}</style><link rel="stylesheet" href="./en.css?v=20261226en25"><style>.ev-sponsor img{height:.78em;width:auto;vertical-align:-.02em;margin-left:.25em}</style></head>
 <body>
 <main id="view-main"><style>
 .hero{position:relative;min-height:0;overflow:hidden;background:#EEF1F2;color:#1E2A33;display:flex;align-items:center}
@@ -177,7 +177,7 @@ footer{background:#EEF1F2}
       <a class="event-schedule-link" href="./schedule.html">Symposium</a>
       <a class="event-schedule-link" href="./speakers.html">Speakers</a>
     </div>
-    <p class="ev-host sans">Hosted by <a href="https://robotics.snu.ac.kr/">SNU Robotics Institute</a></p>
+    <p class="ev-host sans">Hosted by <a href="https://robotics.snu.ac.kr/">SNU Robotics Institute</a> · <span style="white-space:nowrap">Sponsored by <a class="ev-sponsor" href="https://www.robros.co.kr/" aria-label="ROBROS"><img src="../assets/robros-logo.svg" alt="ROBROS"></a></span></p>
   </div>
 </section>
 <section class="feat" id="voices"><div class="wrap">
@@ -193,10 +193,13 @@ footer{background:#EEF1F2}
 .ev a{color:var(--sub)}
 .lv-btns{display:flex;flex-wrap:wrap;gap:12px}
 </style>
-<section class="lv" id="leave"><div class="wrap">
+<section class="lv" id="leave"><div class="wrap lv-row">
+  <div>
   <h2>Leave a Tribute</h2>
   <p>We invite you to leave a tribute to the late Professor Jaeheung Park.</p>
   <div class="lv-btns"><a class="btn" id="leave-btn" style="scroll-margin-top:40vh" href="https://docs.google.com/forms/d/e/1FAIpQLScIr8CjMJfjaJZD-_SGJyYrhuUKl8fB8pCEkxMbKAz2IqpqTg/viewform">Leave a Tribute</a></div>
+  </div>
+  <a class="lv-video" id="lv-video" href="https://youtu.be/wU_u00NzJtM" target="_blank" rel="noopener" data-title="SNU Humanoid Symposium video (YouTube)"><span class="lv-shot"><img src="../symposium-poster.jpg" width="1412" height="2000" loading="lazy" alt="Poster of the SNU Humanoid Symposium, in Korean"><span class="lv-play" aria-hidden="true"></span></span><span class="lv-cap"><span>Watch the video</span><small>1 min, in Korean</small></span></a>
 </div></section>
 
 <section class="bio" id="bio"><style>
@@ -274,6 +277,13 @@ footer .ri-home:hover{color:var(--ink);border-bottom-color:var(--sub)}
 </div></section></main>
 <main id="view-post" class="view"><div class="topbar sans"><div class="in"><a href="#/board">← All tributes</a><a href="#/">Home</a></div></div>
 <article class="post"><div class="wrap" id="post"></div></article></main><script src="../tributes.js?v=20261226a"></script><script src="./tributes-en.js?v=20261227en20"></script>
+<script>/* Event video: plays in place of the poster; without JavaScript the link opens YouTube. */
+(function(){var a=document.getElementById('lv-video');if(!a)return;var box=null;
+a.addEventListener('click',function(e){if(e.ctrlKey||e.metaKey||e.shiftKey||!/^https?:$/.test(location.protocol))return;e.preventDefault();
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/wU_u00NzJtM?autoplay=1&playsinline=1&rel=0&hl=en';f.title=a.dataset.title;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+box=document.createElement('div');box.className='lv-frame';box.append(f);a.replaceWith(box);f.focus()});
+/* Leaving this view stops the video and puts the poster back. */
+window.addEventListener('hashchange',function(){setTimeout(function(){if(box&&!box.offsetParent){box.replaceWith(a);box=null}},0)})})();</script>
 <script src="./site.js?v=20261226en14"></script>
 <script src="./event-schedule.js?v=20261226en23"></script>
 <script src="./speakers.js?v=20261226en15"></script>
