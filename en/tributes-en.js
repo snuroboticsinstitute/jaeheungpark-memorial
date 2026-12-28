@@ -11,6 +11,13 @@
     "khatib": { group: WORLD, name: "Oussama Khatib", role: "Director, Stanford Robotics Lab, Stanford University", source: "Tribute from the Stanford Robotics Lab", original: true,
       key: "Jaeheung’s work helped shape modern robotics, but it was his character that strengthened our community.",
       note: "", cardalt: "Professor Oussama Khatib and Professor Jaeheung Park" },
+    "sentis": { group: WORLD, name: "Luis Sentis", role: "Professor, The University of Texas at Austin · Fellow Ph.D. student at Stanford (2000–2005)", source: "Excerpts from the memorial talk script for IEEE-RAS Humanoids 2026 (Santa Clara, December 8, 2026) and a LinkedIn tribute (June 26, 2026)", original: true,
+      key: "We co-created Whole-Body Control for humanoid robots. We built the mathematical framework that still powers humanoids today.",
+      note: "The talk excerpts come from the written script and may differ slightly from the talk as given.",
+      seps: { 0: "From the memorial talk at Humanoids 2026 · December 8, 2026", 2: "From the LinkedIn tribute · June 26, 2026" },
+      figs: { 1: { img: "../assets/sentis-three.jpg", alt: "Three people smiling with their joined hands raised high" } },
+      linklabel: "Read the original on LinkedIn", cardalt: "Professor Jaeheung Park in front of TOCABI (ANA Avatar XPRIZE finals, 2022)",
+      postcap: "Professor Luis Sentis and Professor Jaeheung Park, Humanoids 2023, Austin" },
     "ieee": { group: WORLD, name: "Frank Park · Oussama Khatib · Nancy Amato · Aude Billard · Kyujin Cho", role: "Co-authors, IEEE Robotics and Automation Society tribute", source: "IEEE Robotics & Automation Magazine, September 2026 · “In Memoriam: Jaeheung Park (1973–2026)” (excerpt)", original: true,
       key: "A leading authority on whole-body humanoid control as well as avatar robotics and human–robot interaction, he combined expertise in robotics, control theory, AI, and mechanics to develop advanced robotic platforms.",
       note: "© 2026 IEEE. The original is also available as a PDF below.", cardalt: "Opening of “In Memoriam: Jaeheung Park” in the IEEE magazine", letterlabel: "Opening of the IEEE original (image)", letteralt: "Opening of “In Memoriam: Jaeheung Park” in the IEEE magazine" },
@@ -114,7 +121,7 @@
     const partial = !e.original && !e.body;
     return Object.assign({}, t, {
       keyen: "", leaden: "", leadko: "", lang: "en",
-      cardimg: path(t.cardimg), letter: path(t.letter), pdf: path(t.pdf), videoposter: path(t.videoposter),
+      cardimg: path(t.cardimg), letter: path(t.letter), pdf: path(t.pdf), videoposter: path(t.videoposter), postimg: path(t.postimg),
       note: e.original ? "" : partial ? "This tribute was written in Korean. Only the excerpt above has been translated." : "Translated from the Korean.",
       ko: !e.original, partial,
     }, e, { body: e.original ? t.body.map((b) => b[0]) : e.body || [] });
