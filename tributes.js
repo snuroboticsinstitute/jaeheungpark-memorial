@@ -68,7 +68,9 @@ const tributes = [
     "link": "https://www.linkedin.com/posts/luis-sentis_i-lost-my-friend-jaeheung-park-today-we-activity-7476089851801513985-wTpf",
     "linklabel": "링크드인 원문 보기",
     "cardimg": "./assets/park-tocabi-xprize.jpg",
-    "cardalt": "TOCABI 앞에 선 박재흥 교수 (2022년 ANA Avatar XPRIZE 결선)"
+    "cardalt": "TOCABI 앞에 선 박재흥 교수 (2022년 ANA Avatar XPRIZE 결선)",
+    "postimg": "./assets/sentis-park.jpg?v=2",
+    "postcap": "루이스 센티스 교수와 박재흥 교수, Humanoids 2023, 오스틴"
   },
   {
     "id": "ieee",
