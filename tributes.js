@@ -67,8 +67,8 @@ const tributes = [
     "note": "발표 부분은 원고에서 옮긴 글로, 실제 발표와는 조금 다를 수 있습니다. 한글은 연구소에서 옮긴 번역입니다.",
     "link": "https://www.linkedin.com/posts/luis-sentis_i-lost-my-friend-jaeheung-park-today-we-activity-7476089851801513985-wTpf",
     "linklabel": "링크드인 원문 보기",
-    "cardimg": "./assets/sentis-park.jpg?v=2",
-    "cardalt": "루이스 센티스 교수와 박재흥 교수 (2023년 오스틴)"
+    "cardimg": "./assets/park-tocabi-xprize.jpg",
+    "cardalt": "TOCABI 앞에 선 박재흥 교수 (2022년 ANA Avatar XPRIZE 결선)"
   },
   {
     "id": "ieee",
