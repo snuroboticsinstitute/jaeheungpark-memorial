@@ -73,6 +73,54 @@ const tributes = [
     "postcap": "루이스 센티스 교수와 박재흥 교수, Humanoids 2023, 오스틴"
   },
   {
+    "id": "ieee",
+    "group": "세계의 동료들",
+    "name": "Frank Park · Oussama Khatib · Nancy Amato · Aude Billard · Kyujin Cho",
+    "role": "IEEE 로보틱스·자동화학회 추모글 공동 집필",
+    "source": "IEEE Robotics & Automation Magazine, 2026년 9월호 · ‘In Memoriam: Jaeheung Park (1973–2026)’ (발췌)",
+    "keyen": "A leading authority on whole-body humanoid control as well as avatar robotics and human–robot interaction, he combined expertise in robotics, control theory, AI, and mechanics to develop advanced robotic platforms with applications ranging from humanoid motion planning and control to telepresence and disaster response.",
+    "key": "휴머노이드 전신 제어는 물론 아바타 로보틱스와 인간-로봇 상호작용 분야의 선도적 권위자였던 그는, 로보틱스·제어 이론·AI·기계공학의 전문성을 결합해 휴머노이드 동작 계획과 제어에서 원격 현전, 재난 대응에 이르는 첨단 로봇 플랫폼을 개발했습니다.",
+    "lang": "both",
+    "body": [
+      [
+        "Jaeheung Park, a pioneering roboticist whose research advanced the fields of humanoid and avatar robotics, and a beloved colleague, mentor, and educator who inspired generations of students and researchers, died on 26 June 2026. He was 53.",
+        "휴머노이드와 아바타 로보틱스 분야를 발전시킨 선구적 로봇공학자이자, 여러 세대의 학생과 연구자에게 영감을 준 사랑받는 동료이자 스승이며 교육자였던 박재흥 교수가 2026년 6월 26일 별세했습니다. 향년 53세였습니다."
+      ],
+      [
+        "Prof. Park was a faculty member at Seoul National University’s Graduate School of Convergence Science and Technology, where he spent more than two decades helping shape its robotics and artificial intelligence (AI) programs into internationally recognized centers for research and education. A leading authority on whole-body humanoid control as well as avatar robotics and human–robot interaction, he combined expertise in robotics, control theory, AI, and mechanics to develop advanced robotic platforms with applications ranging from humanoid motion planning and control to telepresence and disaster response.",
+        "박 교수는 서울대학교 융합과학기술대학원 교수로서 20년 넘게 로보틱스와 인공지능(AI) 프로그램을 국제적으로 인정받는 연구·교육의 거점으로 키우는 데 힘썼습니다. 휴머노이드 전신 제어는 물론 아바타 로보틱스와 인간-로봇 상호작용 분야의 선도적 권위자였던 그는, 로보틱스·제어 이론·AI·기계공학의 전문성을 결합해 휴머노이드 동작 계획과 제어에서 원격 현전, 재난 대응에 이르는 응용을 갖춘 첨단 로봇 플랫폼을 개발했습니다."
+      ],
+      [
+        "Born in South Korea, Prof. Park earned his bachelor’s degree in aerospace engineering from Seoul National University in 1995, followed by a master’s degree from the same institution. He then pursued doctoral studies at Stanford University under the supervision of Oussama Khatib. His doctoral research focused on control strategies for robots in contact, and he received his Ph.D. in aeronautics and astronautics in 2006.",
+        "한국에서 태어난 박 교수는 1995년 서울대학교에서 항공우주공학 학사 학위를 받았고, 같은 학교에서 석사 학위를 받았습니다. 이후 스탠퍼드대학교에서 오사마 카팁 교수의 지도 아래 박사과정을 밟았습니다. 박사 연구는 접촉 상태에 있는 로봇의 제어 전략에 관한 것이었고, 2006년 항공우주공학 박사 학위를 받았습니다."
+      ],
+      [
+        "Prof. Park joined the faculty of Seoul National University in 2009 and went on to serve in several leadership roles, including associate director for research at the Seoul National University AI Institute and vice dean of the Graduate School of Convergence Science and Technology. In recent years, he played a prominent role in national efforts to strengthen Korea’s robotics capabilities. He participated in the government’s K-Humanoid Alliance and contributed to the public-private Moonshot project advancing foundational AI-powered humanoid technologies.",
+        "박 교수는 2009년 서울대학교 교수로 부임한 뒤 서울대학교 AI연구원 연구부원장, 융합과학기술대학원 부원장 등 여러 보직을 맡았습니다. 최근 몇 년간은 한국의 로보틱스 역량을 강화하려는 국가적 노력에서 중요한 역할을 했습니다. 정부의 K-휴머노이드 연합에 참여했고, AI 기반 휴머노이드 원천기술을 발전시키는 민관협력 문샷 사업에도 기여했습니다."
+      ],
+      [
+        "He also distinguished himself in international robotics competitions. In 2015, he led the Seoul National University team in the U.S. Defense Advanced Research Projects Agency (DARPA) Robotics Challenge. In 2022, his team reached the finals of the ANA Avatar XPRIZE, an international competition to accelerate the development of avatar technologies for remote human interaction. That same year, he founded Blue Robin, a company specializing in humanoid, medical, and rehabilitation robotics, with the goal of translating innovations from his laboratory into technologies that could benefit society.",
+        "그는 국제 로봇 경진대회에서도 두각을 나타냈습니다. 2015년에는 미국 방위고등연구계획국(DARPA) 로보틱스 챌린지에서 서울대학교 팀을 이끌었습니다. 2022년에는 원격 인간 상호작용을 위한 아바타 기술 개발을 앞당기려는 국제 대회인 ANA 아바타 엑스프라이즈에서 그의 팀이 결승에 올랐습니다. 같은 해 그는 연구실의 혁신을 사회에 도움이 되는 기술로 옮기겠다는 목표로, 휴머노이드와 의료·재활 로봇을 전문으로 하는 기업 블루로빈을 창업했습니다."
+      ],
+      [
+        "Beyond his research accomplishments, Prof. Park was a generous leader in the international robotics community. He served as senior editor of the International Journal of Robotics Research, and as general chair of the 2025 IEEE-RAS International Conference on Humanoid Robots. As the founder and director of the SNU Dynamic Robot Systems Laboratory, he created a welcoming environment for learning and collaboration, organizing workshops, boot camps, and summer schools that brought together students and researchers from around the world. His infectious enthusiasm, warmth, humility, and gift for bringing people together made him not only an admired scientist but also a cherished friend and colleague to many.",
+        "연구 성과를 넘어, 박 교수는 국제 로보틱스 학계에서 너그러운 리더였습니다. 그는 International Journal of Robotics Research의 시니어 에디터를, 2025 IEEE-RAS 국제 휴머노이드 로봇 학술대회의 대회장을 맡았습니다. 서울대 DYROS 연구실(Dynamic Robot Systems Laboratory)의 설립자이자 책임자로서, 전 세계의 학생과 연구자를 한자리에 모으는 워크숍과 부트캠프, 여름학교를 열며 배움과 협력을 환영하는 환경을 만들었습니다. 사람을 전염시키는 열정과 따뜻함, 겸손함, 그리고 사람들을 하나로 모으는 재능 덕분에 그는 존경받는 과학자일 뿐 아니라 많은 이에게 소중한 친구이자 동료였습니다."
+      ],
+      [
+        "Prof. Park will be remembered not only for his pioneering contributions to robotics but also for his generosity as a mentor, his unwavering optimism, and the vibrant community he helped build. The IEEE Robotics and Automation Society and the larger community of roboticists have lost an inspiring leader and a true friend. His influence lives on in the many students he guided, the colleagues he inspired, and the lasting impact of his work.",
+        "박 교수는 로보틱스에 대한 선구적 기여뿐 아니라 스승으로서의 너그러움, 흔들리지 않던 낙관, 그가 함께 일군 활기찬 공동체로 기억될 것입니다. IEEE 로보틱스·자동화학회와 로봇공학자 공동체 전체는 영감을 주는 리더이자 진정한 친구를 잃었습니다. 그의 영향은 그가 지도한 많은 제자와 그가 영감을 준 동료들, 그리고 그의 연구가 남긴 오래가는 영향 속에 살아 있습니다."
+      ]
+    ],
+    "sign": "",
+    "note": "한글은 연구소에서 옮긴 번역입니다. © 2026 IEEE. 영어 원문은 아래 PDF로도 볼 수 있습니다.",
+    "pdf": "./assets/ieee-in-memoriam-jaeheung-park.pdf",
+    "cardimg": "./assets/ieee-header.jpg",
+    "cardalt": "IEEE 학회지 In Memoriam: Jaeheung Park 첫머리",
+    "letter": "./assets/ieee-header.jpg",
+    "letterlabel": "IEEE 원문 첫머리 (이미지)",
+    "letteralt": "IEEE 학회지 In Memoriam: Jaeheung Park 첫머리"
+  },
+  {
     "id": "sh-park",
     "group": "함께 일한 사람들",
     "name": "박수한",
@@ -686,53 +734,5 @@ const tributes = [
       "길지 않은 삶이었지만 최고의 인생을 행복하고 즐겁게 살았기에 후회가 없다고 말했던 사람, 박재흥 씨! 함께한 모든 날이 선물이었고, 고맙고 또 고맙습니다. 사랑합니다."
     ],
     "sign": ""
-  },
-  {
-    "id": "ieee",
-    "group": "세계의 동료들",
-    "name": "Frank Park · Oussama Khatib · Nancy Amato · Aude Billard · Kyujin Cho",
-    "role": "IEEE 로보틱스·자동화학회 추모글 공동 집필",
-    "source": "IEEE Robotics & Automation Magazine, 2026년 9월호 · ‘In Memoriam: Jaeheung Park (1973–2026)’ (발췌)",
-    "keyen": "A leading authority on whole-body humanoid control as well as avatar robotics and human–robot interaction, he combined expertise in robotics, control theory, AI, and mechanics to develop advanced robotic platforms with applications ranging from humanoid motion planning and control to telepresence and disaster response.",
-    "key": "휴머노이드 전신 제어는 물론 아바타 로보틱스와 인간-로봇 상호작용 분야의 선도적 권위자였던 그는, 로보틱스·제어 이론·AI·기계공학의 전문성을 결합해 휴머노이드 동작 계획과 제어에서 원격 현전, 재난 대응에 이르는 첨단 로봇 플랫폼을 개발했습니다.",
-    "lang": "both",
-    "body": [
-      [
-        "Jaeheung Park, a pioneering roboticist whose research advanced the fields of humanoid and avatar robotics, and a beloved colleague, mentor, and educator who inspired generations of students and researchers, died on 26 June 2026. He was 53.",
-        "휴머노이드와 아바타 로보틱스 분야를 발전시킨 선구적 로봇공학자이자, 여러 세대의 학생과 연구자에게 영감을 준 사랑받는 동료이자 스승이며 교육자였던 박재흥 교수가 2026년 6월 26일 별세했습니다. 향년 53세였습니다."
-      ],
-      [
-        "Prof. Park was a faculty member at Seoul National University’s Graduate School of Convergence Science and Technology, where he spent more than two decades helping shape its robotics and artificial intelligence (AI) programs into internationally recognized centers for research and education. A leading authority on whole-body humanoid control as well as avatar robotics and human–robot interaction, he combined expertise in robotics, control theory, AI, and mechanics to develop advanced robotic platforms with applications ranging from humanoid motion planning and control to telepresence and disaster response.",
-        "박 교수는 서울대학교 융합과학기술대학원 교수로서 20년 넘게 로보틱스와 인공지능(AI) 프로그램을 국제적으로 인정받는 연구·교육의 거점으로 키우는 데 힘썼습니다. 휴머노이드 전신 제어는 물론 아바타 로보틱스와 인간-로봇 상호작용 분야의 선도적 권위자였던 그는, 로보틱스·제어 이론·AI·기계공학의 전문성을 결합해 휴머노이드 동작 계획과 제어에서 원격 현전, 재난 대응에 이르는 응용을 갖춘 첨단 로봇 플랫폼을 개발했습니다."
-      ],
-      [
-        "Born in South Korea, Prof. Park earned his bachelor’s degree in aerospace engineering from Seoul National University in 1995, followed by a master’s degree from the same institution. He then pursued doctoral studies at Stanford University under the supervision of Oussama Khatib. His doctoral research focused on control strategies for robots in contact, and he received his Ph.D. in aeronautics and astronautics in 2006.",
-        "한국에서 태어난 박 교수는 1995년 서울대학교에서 항공우주공학 학사 학위를 받았고, 같은 학교에서 석사 학위를 받았습니다. 이후 스탠퍼드대학교에서 오사마 카팁 교수의 지도 아래 박사과정을 밟았습니다. 박사 연구는 접촉 상태에 있는 로봇의 제어 전략에 관한 것이었고, 2006년 항공우주공학 박사 학위를 받았습니다."
-      ],
-      [
-        "Prof. Park joined the faculty of Seoul National University in 2009 and went on to serve in several leadership roles, including associate director for research at the Seoul National University AI Institute and vice dean of the Graduate School of Convergence Science and Technology. In recent years, he played a prominent role in national efforts to strengthen Korea’s robotics capabilities. He participated in the government’s K-Humanoid Alliance and contributed to the public-private Moonshot project advancing foundational AI-powered humanoid technologies.",
-        "박 교수는 2009년 서울대학교 교수로 부임한 뒤 서울대학교 AI연구원 연구부원장, 융합과학기술대학원 부원장 등 여러 보직을 맡았습니다. 최근 몇 년간은 한국의 로보틱스 역량을 강화하려는 국가적 노력에서 중요한 역할을 했습니다. 정부의 K-휴머노이드 연합에 참여했고, AI 기반 휴머노이드 원천기술을 발전시키는 민관협력 문샷 사업에도 기여했습니다."
-      ],
-      [
-        "He also distinguished himself in international robotics competitions. In 2015, he led the Seoul National University team in the U.S. Defense Advanced Research Projects Agency (DARPA) Robotics Challenge. In 2022, his team reached the finals of the ANA Avatar XPRIZE, an international competition to accelerate the development of avatar technologies for remote human interaction. That same year, he founded Blue Robin, a company specializing in humanoid, medical, and rehabilitation robotics, with the goal of translating innovations from his laboratory into technologies that could benefit society.",
-        "그는 국제 로봇 경진대회에서도 두각을 나타냈습니다. 2015년에는 미국 방위고등연구계획국(DARPA) 로보틱스 챌린지에서 서울대학교 팀을 이끌었습니다. 2022년에는 원격 인간 상호작용을 위한 아바타 기술 개발을 앞당기려는 국제 대회인 ANA 아바타 엑스프라이즈에서 그의 팀이 결승에 올랐습니다. 같은 해 그는 연구실의 혁신을 사회에 도움이 되는 기술로 옮기겠다는 목표로, 휴머노이드와 의료·재활 로봇을 전문으로 하는 기업 블루로빈을 창업했습니다."
-      ],
-      [
-        "Beyond his research accomplishments, Prof. Park was a generous leader in the international robotics community. He served as senior editor of the International Journal of Robotics Research, and as general chair of the 2025 IEEE-RAS International Conference on Humanoid Robots. As the founder and director of the SNU Dynamic Robot Systems Laboratory, he created a welcoming environment for learning and collaboration, organizing workshops, boot camps, and summer schools that brought together students and researchers from around the world. His infectious enthusiasm, warmth, humility, and gift for bringing people together made him not only an admired scientist but also a cherished friend and colleague to many.",
-        "연구 성과를 넘어, 박 교수는 국제 로보틱스 학계에서 너그러운 리더였습니다. 그는 International Journal of Robotics Research의 시니어 에디터를, 2025 IEEE-RAS 국제 휴머노이드 로봇 학술대회의 대회장을 맡았습니다. 서울대 DYROS 연구실(Dynamic Robot Systems Laboratory)의 설립자이자 책임자로서, 전 세계의 학생과 연구자를 한자리에 모으는 워크숍과 부트캠프, 여름학교를 열며 배움과 협력을 환영하는 환경을 만들었습니다. 사람을 전염시키는 열정과 따뜻함, 겸손함, 그리고 사람들을 하나로 모으는 재능 덕분에 그는 존경받는 과학자일 뿐 아니라 많은 이에게 소중한 친구이자 동료였습니다."
-      ],
-      [
-        "Prof. Park will be remembered not only for his pioneering contributions to robotics but also for his generosity as a mentor, his unwavering optimism, and the vibrant community he helped build. The IEEE Robotics and Automation Society and the larger community of roboticists have lost an inspiring leader and a true friend. His influence lives on in the many students he guided, the colleagues he inspired, and the lasting impact of his work.",
-        "박 교수는 로보틱스에 대한 선구적 기여뿐 아니라 스승으로서의 너그러움, 흔들리지 않던 낙관, 그가 함께 일군 활기찬 공동체로 기억될 것입니다. IEEE 로보틱스·자동화학회와 로봇공학자 공동체 전체는 영감을 주는 리더이자 진정한 친구를 잃었습니다. 그의 영향은 그가 지도한 많은 제자와 그가 영감을 준 동료들, 그리고 그의 연구가 남긴 오래가는 영향 속에 살아 있습니다."
-      ]
-    ],
-    "sign": "",
-    "note": "한글은 연구소에서 옮긴 번역입니다. © 2026 IEEE. 영어 원문은 아래 PDF로도 볼 수 있습니다.",
-    "pdf": "./assets/ieee-in-memoriam-jaeheung-park.pdf",
-    "cardimg": "./assets/ieee-header.jpg",
-    "cardalt": "IEEE 학회지 In Memoriam: Jaeheung Park 첫머리",
-    "letter": "./assets/ieee-header.jpg",
-    "letterlabel": "IEEE 원문 첫머리 (이미지)",
-    "letteralt": "IEEE 학회지 In Memoriam: Jaeheung Park 첫머리"
   }
 ];
