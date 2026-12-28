@@ -68,8 +68,8 @@ const tributes = [
     "note": "발표 부분은 원고에서 옮긴 글로, 실제 발표와는 조금 다를 수 있습니다. 한글은 연구소에서 옮긴 번역입니다.",
     "link": "https://www.linkedin.com/posts/luis-sentis_i-lost-my-friend-jaeheung-park-today-we-activity-7476089851801513985-wTpf",
     "linklabel": "링크드인 원문 보기",
-    "cardimg": "./assets/paper-wbc-ko.jpg",
-    "cardalt": "논문 Whole-Body Dynamic Behavior and Control of Human-Like Robots (휴머노이드의 전신 움직임 제어), 휴머노이드 학술지에서 가장 많이 인용된 논문 중 하나, 카팁·센티스·박재흥·워런, 2004",
+    "cardimg": "./assets/sentis-three.jpg",
+    "cardalt": "세 사람이 맞잡은 손을 높이 들고 웃는 사진",
     "postimg": "./assets/sentis-three.jpg",
     "postalt": "세 사람이 맞잡은 손을 높이 들고 웃는 사진"
   },
