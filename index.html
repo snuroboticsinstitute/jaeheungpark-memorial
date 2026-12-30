@@ -126,13 +126,13 @@ footer{background:#EEF1F2}
 .film-btn{position:relative;display:block;color:#fff;text-decoration:none;cursor:pointer}
 .film-view{display:block;aspect-ratio:16/9;isolation:isolate;overflow:hidden;background:#EEF1F2;-webkit-mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 84%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 9%,#000 91%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 84%,transparent);mask-composite:intersect}
 .film-view video{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(1.08);mix-blend-mode:multiply}
-.film-cap{position:absolute;left:0;bottom:10px;display:inline-flex;align-items:center;gap:12px;padding:11px 20px 11px 16px;background:#2F5A2A;font-family:"Noto Sans KR",sans-serif;font-size:15px;font-weight:700;line-height:1.5}
-.film-cap::before{content:"";border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent #fff}
-.film-cap small{font-size:13px;font-weight:400}
-.film-btn:hover .film-cap{background:#244720}
+.film-cap{position:absolute;left:0;bottom:8px;display:inline-flex;align-items:center;gap:8px;padding:4px 2px;background:none;color:rgba(30,42,51,.5);font-family:"Noto Sans KR",sans-serif;font-size:12.5px;font-weight:400;line-height:1.5;letter-spacing:.02em;transition:color .2s}
+.film-cap::before{content:"";border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent currentColor}
+.film-cap small{font-size:11.5px;font-weight:400;opacity:.85}
+.film-btn:hover .film-cap,.film-btn:focus-visible .film-cap{color:rgba(30,42,51,.85)}
 .film-btn:focus-visible{outline:2px solid #2F5A2A;outline-offset:4px}
 .film-frame{aspect-ratio:16/9;background:#000}.film-frame iframe{display:block;width:100%;height:100%;border:0}
-@media(max-width:560px){#view-main .hero .in .film{margin:16px -22px 0}.film-cap{left:22px;bottom:6px;padding:8px 14px 8px 12px;font-size:14px}}
+@media(max-width:560px){#view-main .hero .in .film{margin:16px -22px 0}.film-cap{left:22px;bottom:4px;font-size:12px}}
 </style>
 <section class="hero">
   <a class="lang-en" href="./en/" lang="en" hreflang="en">English</a>
